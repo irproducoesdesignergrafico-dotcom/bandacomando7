@@ -1,0 +1,3932 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#080808" name="theme-color"/>
+<meta content="COMANDO 7 — Banda de Manga (MG), com Igor Almeida nos vocais. Pagodão, arrochadeira, lançamentos e contatos para shows." name="description"/>
+<title>COMANDO 7 | Página Oficial</title>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="COMANDO 7 | Página Oficial"/>
+<meta property="og:description" content="Pagodão • Arrochadeira • O Comandante do Grave na Voz. Confira agenda, músicas, galerias e contatos oficiais."/>
+<meta property="og:image" content="Imagens e Logos/igor_perfil_e_favicon.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="COMANDO 7 | Página Oficial"/>
+<meta name="twitter:description" content="Pagodão • Arrochadeira • O Comandante do Grave na Voz."/>
+<meta name="twitter:image" content="Imagens e Logos/igor_perfil_e_favicon.jpg"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="COMANDO 7"/>
+<link rel="icon" type="image/jpeg" href="Imagens e Logos/igor_perfil_e_favicon.jpg"/>
+<link rel="apple-touch-icon" href="Imagens e Logos/igor_perfil_e_favicon.jpg"/>
+<link rel="manifest" id="dynamicWebManifest" href=""/>
+<style>
+:root{
+  --bg:#080808;
+  --panel:#171717;
+  --orange:#ff7a1a;
+  --orange2:#ff9a45;
+  --white:#f7f7f7;
+  --muted:#b9b9b9;
+  --line:rgba(255,255,255,.1);
+  --danger:#e63946;
+}
+*{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scrollbar-width:thin;
+  scrollbar-color:var(--orange) #121212;
+}
+::-webkit-scrollbar{width:9px;height:9px}
+::-webkit-scrollbar-track{background:#121212;border-radius:999px}
+::-webkit-scrollbar-thumb{
+  background:linear-gradient(180deg,var(--orange2),var(--orange));
+  border-radius:999px;
+  border:2px solid #121212;
+}
+::-webkit-scrollbar-thumb:hover{background:var(--orange2)}
+
+body{
+  margin:0;
+  min-height:100vh;
+  color:var(--white);
+  background:radial-gradient(ellipse at 50% -12%,rgba(255,122,26,.16),transparent 38%),var(--bg);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.5;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+
+.page{width:min(100% - 28px,520px);margin:auto;padding:34px 0 30px}
+.hero{text-align:center;padding:12px 12px 25px}
+
+/* Foto principal do perfil ajustada: aro interno preto, borda externa laranja e destaque no hover sem borda escura externa */
+.brand-logo{
+  width:min(68vw,218px);
+  height:auto;
+  aspect-ratio:1;
+  margin:0 auto 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  border-radius:50%;
+  background:#000000;
+  padding:3px;
+  border:2.5px solid var(--orange);
+  box-shadow:0 0 24px rgba(255,122,26,.34);
+  transition:transform .28s cubic-bezier(.22,1,.36,1), border-color .28s ease, box-shadow .28s ease;
+  cursor:pointer;
+}
+.brand-logo:hover,.brand-logo:focus-visible{
+  transform:scale(1.06) translateY(-3px);
+  border-color:var(--orange2);
+  box-shadow:0 0 36px rgba(255,122,26,.68);
+  outline:none;
+}
+.brand-logo img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 18%;
+  transform:scale(1.06);
+  border-radius:50%;
+  background:#000000;
+  transition:transform .35s ease, filter .28s ease;
+}
+.brand-logo:hover img,.brand-logo:focus-visible img{
+  transform:scale(1.1);
+  filter:brightness(1.06) contrast(1.04);
+}
+
+.eyebrow{color:var(--orange2);text-transform:uppercase;letter-spacing:3px;font-size:10px;font-weight:800;margin-bottom:5px}
+h1{margin:0;font-size:clamp(34px,9vw,48px);line-height:1;letter-spacing:1.5px;font-weight:950}
+h1 span{color:var(--orange)}
+.tagline{color:#dedede;margin:12px 0 0;font-size:14px}
+
+/* Botão interativo Natural De Manga — MG */
+.origin-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  margin-top:16px;
+  border:1px solid var(--orange2);
+  background:linear-gradient(135deg,var(--orange),#e86505);
+  color:#ffffff;
+  padding:8px 16px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:800;
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(255,122,26,.28);
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease;
+}
+.origin-btn:hover,.origin-btn:focus-visible,.origin-btn[aria-expanded="true"]{
+  transform:scale(1.06) translateY(-1px);
+  background:linear-gradient(135deg,var(--orange2),var(--orange));
+  border-color:#ffffff;
+  box-shadow:0 10px 26px rgba(255,122,26,.52);
+  outline:none;
+}
+
+.section-label{margin:22px 4px 11px;color:var(--orange2);text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:900}
+.links{display:grid;gap:11px}
+.link-card{
+  width:100%;
+  min-height:70px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  padding:12px 16px;
+  border:1px solid var(--line);
+  border-radius:17px;
+  background:linear-gradient(110deg,#1b1b1b,#111);
+  transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease;
+  box-shadow:0 7px 20px #0003;
+  text-align:left;
+  color:inherit;
+  cursor:pointer;
+}
+.link-card:hover,.link-card:focus-visible{
+  transform:translateY(-2px);
+  border-color:var(--orange);
+  background:#222;
+  box-shadow:0 10px 24px rgba(255,122,26,.22);
+  outline:none;
+}
+.icon-box{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:13px;background:var(--orange);color:#111;font-size:21px;font-weight:950}
+.icon-box.light{background:#f2f2f2;color:#111}
+.icon-box.outline{background:#252525;color:var(--orange2);border:1px solid #ff7a1a66}
+.icon-box svg{width:27px;height:27px;display:block}
+.icon-box.media-pro{background:transparent;padding:0;overflow:visible;box-shadow:0 6px 18px rgba(255,122,26,.35);transition:transform .22s cubic-bezier(.22,1,.36,1),box-shadow .22s ease}
+.icon-box.media-pro svg{width:46px;height:46px;border-radius:13px;display:block}
+.link-card:hover .icon-box.media-pro,.link-card:focus-visible .icon-box.media-pro{transform:scale(1.08) rotate(-2deg);box-shadow:0 10px 24px rgba(255,122,26,.58)}
+.link-copy{min-width:0;flex:1}
+.link-title{display:block;font-size:16px;font-weight:800;line-height:1.2}
+.link-sub{display:block;margin-top:4px;color:var(--muted);font-size:11px}
+.arrow{color:var(--orange2);font-size:22px;padding-left:5px}
+
+.content-card{border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#191919,#101010);padding:20px;margin-top:11px;animation:reveal .22s ease-out}
+.content-card[hidden]{display:none}
+.content-card h2{margin:0 0 11px;font-size:20px}
+.content-card h2 em{color:var(--orange);font-style:normal}
+.content-card p{margin:0 0 12px;color:#d1d1d1;font-size:14px}
+.content-card p:last-child{margin-bottom:0}
+
+/* Foto do cantor na Biografia abaixo do texto */
+.bio-singer-showcase{
+  margin:18px auto 8px;
+  text-align:center;
+}
+.bio-singer-frame{
+  width:162px;
+  height:162px;
+  margin:0 auto 8px;
+  border-radius:50%;
+  overflow:hidden;
+  border:2.5px solid var(--orange);
+  box-shadow:0 8px 24px rgba(255,122,26,.3);
+  background:#111;
+}
+.bio-singer-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 18%;
+  display:block;
+}
+.bio-singer-caption{
+  font-size:11px;
+  color:var(--orange2);
+  font-weight:700;
+  letter-spacing:.4px;
+}
+
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:15px}
+.stat{
+  padding:13px 11px;
+  border-radius:14px;
+  background:#222;
+  border:1px solid #ffffff12;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.stat-clickable{
+  cursor:pointer;
+}
+.stat-clickable:hover,.stat-clickable:focus-visible{
+  transform:translateY(-2px);
+  border-color:var(--orange);
+  background:#282828;
+  box-shadow:0 8px 20px rgba(255,122,26,.24);
+  outline:none;
+}
+.stat-row-ig{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+}
+.stat strong{display:block;color:var(--orange2);font-size:18px;line-height:1.15}
+.stat span{display:block;color:#c7c7c7;font-size:10px;margin-top:5px}
+.manga-hint{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  color:var(--orange2);
+  font-weight:700;
+}
+
+/* Link e ícone oficial do Instagram nos cartões da Biografia */
+.stat-ig-link{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:28px;
+  height:28px;
+  flex:0 0 28px;
+  border-radius:8px;
+  background:#161616;
+  border:1px solid rgba(255,122,26,.45);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.stat-ig-link svg{width:18px;height:18px;display:block}
+.stat-ig-link:hover,.stat-ig-link:focus-visible{
+  transform:scale(1.15) translateY(-1px);
+  border-color:var(--orange);
+  background:#2a2a2a;
+  box-shadow:0 4px 14px rgba(255,122,26,.45);
+  outline:none;
+}
+.stat-ig-link::after{
+  content:attr(data-tooltip);
+  position:absolute;
+  bottom:calc(100% + 7px);
+  right:0;
+  width:max-content;
+  max-width:210px;
+  padding:6px 9px;
+  border-radius:8px;
+  background:#111;
+  border:1px solid var(--orange);
+  color:#fff;
+  font-size:10px;
+  font-weight:700;
+  line-height:1.3;
+  box-shadow:0 8px 20px rgba(0,0,0,.7);
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(4px);
+  transition:opacity .18s ease,transform .18s ease;
+  z-index:30;
+}
+.stat-ig-link:hover::after,.stat-ig-link:focus-visible::after{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.music-list{display:grid;gap:8px;margin-top:13px}
+.music-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:11px 12px;
+  border-radius:12px;
+  background:#222;
+  border:1px solid #ffffff0f;
+  font-size:13px;
+  font-weight:700;
+  min-height:78px;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.music-item:hover,.music-item:focus-visible{
+  border-color:var(--orange);
+  background:#292929;
+  transform:translateX(3px);
+  box-shadow:0 6px 18px rgba(255,122,26,.2);
+  outline:none;
+}
+.music-item .play{color:var(--orange);font-size:18px}
+.track-cover{width:56px;height:56px;flex:0 0 56px;object-fit:cover;border-radius:8px;border:1px solid #ffffff20}
+.music-item>span:first-of-type{flex:1}
+.track-platform{font-size:9px;color:#aaa;font-weight:600;white-space:nowrap}
+
+.note{border-left:3px solid var(--orange);padding:9px 12px;background:#ff7a1a12;color:#d6d6d6;font-size:11px;border-radius:0 10px 10px 0;margin-top:12px}
+.email-placeholder{opacity:.78;cursor:default}
+.email-placeholder:hover{transform:none;border-color:var(--line);background:linear-gradient(110deg,#1b1b1b,#111);box-shadow:0 7px 20px #0003}
+
+/* Redes Sociais (3 colunas sem YouTube) e Plataformas Digitais (5 colunas com Spotify) */
+.social-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.social-row.platforms{grid-template-columns:repeat(5,minmax(0,1fr))}
+.social-tile{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:72px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:#171717;
+  color:#eee;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.social-tile svg{width:32px;height:32px}
+.social-tile:hover,.social-tile:focus-visible{
+  transform:translateY(-4px) scale(1.07);
+  border-color:var(--orange);
+  background:#222;
+  box-shadow:0 9px 24px rgba(255,122,26,.32);
+  outline:none;
+}
+
+/* Rodapé com Logo WJ Produções clicável e destacada */
+.footer{text-align:center;padding:28px 10px 8px;color:#858585;font-size:10px}
+.footer-logo-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:124px;
+  height:58px;
+  margin:0 auto 12px;
+  padding:6px 10px;
+  border-radius:14px;
+  border:1px solid transparent;
+  background:transparent;
+  transition:transform .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.footer-logo-link:hover,.footer-logo-link:focus-visible{
+  transform:scale(1.08) translateY(-2px);
+  border-color:var(--orange);
+  background:rgba(255,122,26,.12);
+  box-shadow:0 8px 22px rgba(255,122,26,.3);
+  outline:none;
+}
+.footer-logo-link img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.footer strong{color:#c9c9c9}
+
+/* Painéis e Modais */
+.panel-backdrop{position:fixed;inset:0;z-index:25;background:#000c;display:none;align-items:center;justify-content:center;padding:18px}
+.panel-backdrop.open{display:flex}
+.panel-dialog{position:relative;width:min(100%,520px);max-height:min(86vh,760px);overflow:auto;border:1px solid #ff7a1a66;border-radius:22px;background:#101010;padding:48px 16px 16px;box-shadow:0 22px 70px #000b;animation:reveal .2s ease-out}
+.panel-dialog .content-card{margin:0;border:0;padding:8px 5px;background:transparent;animation:none}
+.panel-dialog .content-card[hidden]{display:none}
+
+/* Botão X dinâmico e vermelho ao passar o mouse */
+.panel-close,.close{
+  border:1px solid rgba(255,255,255,.16);
+  background:#282828;
+  color:#fff;
+  border-radius:50%;
+  width:36px;
+  height:36px;
+  font-size:22px;
+  line-height:1;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  transition:background .18s ease,color .18s ease,transform .2s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.panel-close{position:absolute;top:12px;right:12px;z-index:2}
+.panel-close:hover,.panel-close:focus-visible,.close:hover,.close:focus-visible{
+  background:var(--danger);
+  border-color:#ff758f;
+  color:#ffffff;
+  transform:rotate(90deg) scale(1.1);
+  box-shadow:0 0 16px rgba(230,57,70,.65);
+  outline:none;
+}
+
+.modal-backdrop{position:fixed;inset:0;z-index:35;background:#000b;display:none;align-items:center;justify-content:center;padding:18px}
+.modal-backdrop.open{display:flex}
+.modal{width:min(100%,440px);max-height:85vh;overflow:auto;border:1px solid #ff7a1a66;border-radius:22px;background:linear-gradient(145deg,#202020,#0d0d0d);padding:21px;box-shadow:0 22px 70px #000b;animation:reveal .18s ease-out}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.modal h2{font-size:21px;margin:0}
+.modal h2 em{color:var(--orange);font-style:normal}
+.modal p{color:#d4d4d4;font-size:13.5px;margin:0 0 11px;line-height:1.55}
+.modal-intro{color:#bbb;font-size:12px;margin:0 0 15px}
+.contact-option{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:13px;
+  margin-top:9px;
+  border:1px solid #ffffff16;
+  border-radius:14px;
+  background:#181818;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.contact-option:hover,.contact-option:focus-visible{
+  border-color:var(--orange);
+  background:#222;
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(255,122,26,.22);
+  outline:none;
+}
+.wa{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:13px;background:#20c96b;color:white}
+.wa svg{width:27px;height:27px;display:block}
+.contact-option strong{display:block;font-size:14px}
+.contact-option small{display:block;color:#bbb;font-size:11px;margin-top:3px}
+.contact-option .go{margin-left:auto;color:var(--orange2);font-size:21px}
+
+.bio-emblem{background:#080808;border:1px solid #ffffff22;padding:2px;overflow:hidden}
+.bio-emblem img{width:100%;height:100%;object-fit:contain;border-radius:50%;display:block}
+
+/* Barra de Compartilhamento na Parte Inferior da Página (não sobrepõe leitura no celular) */
+.share-section{
+  margin-top:26px;
+  padding-top:18px;
+  border-top:1px solid var(--line);
+  text-align:center;
+}
+.share-dock{
+  display:inline-flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:10px 14px;
+  border-radius:18px;
+  background:linear-gradient(145deg,#181818,#101010);
+  border:1px solid rgba(255,122,26,.35);
+  box-shadow:0 10px 26px rgba(0,0,0,.45);
+}
+.share-btn{
+  width:40px;
+  height:40px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.12);
+  background:#1f1f1f;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  padding:0;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.share-btn svg{width:22px;height:22px;display:block}
+.share-btn:hover,.share-btn:focus-visible{
+  transform:translateY(-3px) scale(1.1);
+  border-color:var(--orange);
+  background:#2a2a2a;
+  box-shadow:0 6px 16px rgba(255,122,26,.4);
+  outline:none;
+}
+.share-toast{
+  position:fixed;
+  left:50%;
+  bottom:22px;
+  transform:translateX(-50%);
+  background:#141414;
+  color:#fff;
+  border:1px solid var(--orange);
+  padding:9px 15px;
+  border-radius:12px;
+  font-size:12px;
+  font-weight:700;
+  box-shadow:0 10px 28px rgba(0,0,0,.78);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .2s ease;
+  z-index:45;
+  max-width:calc(100vw - 32px);
+  text-align:center;
+}
+.share-toast.show{opacity:1}
+
+@keyframes reveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:600px){
+  .page{padding-top:45px}
+  .hero{padding-bottom:30px}
+  .link-card{min-height:76px}
+}
+@media(max-width:440px){
+  .share-dock{gap:8px;padding:8px 11px}
+  .share-btn{width:36px;height:36px;border-radius:10px}
+  .share-btn svg{width:20px;height:20px}
+  .social-row.platforms{gap:7px}
+  .social-row.platforms .social-tile{min-height:62px}
+  .social-row.platforms .social-tile svg{width:26px;height:26px}
+  .track-platform{display:none}
+  .music-item .track-cover{width:48px;height:48px;flex-basis:48px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+
+/* Seção FOTOS DOS SHOWS */
+.shows-gallery-section{
+  margin-top:22px;
+}
+.shows-gallery-grid{
+  display:grid;
+  gap:13px;
+}
+.show-gallery-card{
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:linear-gradient(145deg,#191919,#101010);
+  overflow:hidden;
+  box-shadow:0 8px 24px rgba(0,0,0,.42);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.show-gallery-card:hover{
+  transform:translateY(-2px);
+  border-color:var(--orange);
+  box-shadow:0 12px 28px rgba(255,122,26,.22);
+}
+.show-gallery-cover-wrap{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/9;
+  background:#0c0c0c;
+  overflow:hidden;
+  border-bottom:1px solid var(--line);
+}
+.show-gallery-cover-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+  transition:transform .35s ease;
+}
+.show-gallery-card:hover .show-gallery-cover-wrap img{
+  transform:scale(1.03);
+}
+.show-gallery-badge{
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:rgba(8,8,8,.84);
+  border:1px solid rgba(255,122,26,.65);
+  color:var(--orange2);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.6px;
+  text-transform:uppercase;
+  padding:4px 10px;
+  border-radius:999px;
+  backdrop-filter:blur(6px);
+}
+.show-gallery-body{
+  padding:16px 18px 18px;
+}
+.show-gallery-title{
+  margin:0;
+  font-size:17px;
+  font-weight:900;
+  letter-spacing:.4px;
+  color:var(--white);
+}
+.show-gallery-meta{
+  margin:6px 0 14px;
+  font-size:12px;
+  color:var(--muted);
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 14px;
+}
+.show-gallery-meta strong{
+  color:#e5e5e5;
+  font-weight:700;
+}
+.gallery-cta-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  width:100%;
+  padding:12px 16px;
+  border-radius:13px;
+  border:1px solid var(--orange2);
+  background:linear-gradient(135deg,var(--orange),#e86505);
+  color:#ffffff;
+  font-size:12.5px;
+  font-weight:900;
+  letter-spacing:.7px;
+  text-transform:uppercase;
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(255,122,26,.28);
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease;
+}
+.gallery-cta-btn:hover,.gallery-cta-btn:focus-visible{
+  transform:translateY(-1px);
+  background:linear-gradient(135deg,var(--orange2),var(--orange));
+  border-color:#ffffff;
+  box-shadow:0 10px 24px rgba(255,122,26,.48);
+  outline:none;
+}
+
+/* Rodapé: Área Administrativa discreta (destaca apenas ao clicar/focar) */
+.admin-footer-link{
+  display:inline-block;
+  margin-top:12px;
+  padding:4px 10px;
+  border-radius:999px;
+  border:1px solid transparent;
+  background:transparent;
+  color:#5c5c5c;
+  font-size:10px;
+  font-weight:600;
+  cursor:pointer;
+  transition:color .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.admin-footer-link:active,.admin-footer-link:focus-visible,.admin-footer-link.clicked-highlight{
+  color:var(--orange2);
+  border-color:rgba(255,122,26,.55);
+  background:rgba(255,122,26,.12);
+  box-shadow:0 0 14px rgba(255,122,26,.25);
+  outline:none;
+}
+
+/* Painel Administrativo (Modal Responsivo Completo) */
+.admin-modal{
+  width:min(100%,640px);
+  max-height:90vh;
+}
+.admin-tabs{
+  display:flex;
+  gap:8px;
+  margin:12px 0 16px;
+  border-bottom:1px solid var(--line);
+  padding-bottom:10px;
+}
+.admin-tab-btn{
+  flex:1;
+  padding:9px 12px;
+  border-radius:11px;
+  border:1px solid var(--line);
+  background:#181818;
+  color:#ccc;
+  font-size:12px;
+  font-weight:800;
+  cursor:pointer;
+  transition:all .18s ease;
+}
+.admin-tab-btn.active{
+  background:linear-gradient(135deg,var(--orange),#e86505);
+  border-color:var(--orange2);
+  color:#fff;
+}
+.admin-form{
+  display:grid;
+  gap:11px;
+}
+.admin-row-2{
+  display:grid;
+  grid-template-columns:1fr 90px;
+  gap:10px;
+}
+.admin-field label{
+  display:block;
+  font-size:11px;
+  font-weight:700;
+  color:#d0d0d0;
+  margin-bottom:4px;
+}
+.admin-field input[type="text"],
+.admin-field input[type="url"],
+.admin-field input[type="password"]{
+  width:100%;
+  padding:10px 12px;
+  border-radius:11px;
+  border:1px solid rgba(255,255,255,.15);
+  background:#121212;
+  color:#fff;
+  font-size:13px;
+}
+.admin-field input:focus{
+  outline:none;
+  border-color:var(--orange);
+  box-shadow:0 0 0 2px rgba(255,122,26,.22);
+}
+.admin-file-box{
+  border:1.5px dashed rgba(255,122,26,.55);
+  border-radius:13px;
+  padding:12px;
+  background:#141414;
+  text-align:center;
+}
+.admin-file-box input[type="file"]{
+  width:100%;
+  color:#ccc;
+  font-size:12px;
+}
+.admin-preview-box{
+  margin-top:10px;
+  border-radius:11px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  aspect-ratio:16/9;
+  background:#080808;
+  display:none;
+}
+.admin-preview-box.has-img{
+  display:block;
+}
+.admin-preview-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.admin-check-row{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:12.5px;
+  color:#e2e2e2;
+  cursor:pointer;
+}
+.admin-check-row input{
+  accent-color:var(--orange);
+  width:16px;
+  height:16px;
+}
+.admin-actions{
+  display:flex;
+  gap:8px;
+  margin-top:4px;
+}
+.admin-btn-primary{
+  flex:1;
+  padding:11px 14px;
+  border-radius:12px;
+  border:1px solid var(--orange2);
+  background:linear-gradient(135deg,var(--orange),#e86505);
+  color:#fff;
+  font-size:12.5px;
+  font-weight:900;
+  cursor:pointer;
+}
+.admin-btn-primary:hover{
+  background:linear-gradient(135deg,var(--orange2),var(--orange));
+}
+.admin-btn-secondary{
+  padding:11px 14px;
+  border-radius:12px;
+  border:1px solid var(--line);
+  background:#222;
+  color:#ddd;
+  font-size:12px;
+  font-weight:700;
+  cursor:pointer;
+}
+.admin-list{
+  display:grid;
+  gap:10px;
+}
+.admin-item{
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:#151515;
+  padding:11px;
+  display:grid;
+  grid-template-columns:92px 1fr;
+  gap:11px;
+  align-items:center;
+}
+.admin-item-thumb{
+  width:92px;
+  height:56px;
+  border-radius:9px;
+  object-fit:cover;
+  background:#080808;
+  border:1px solid rgba(255,255,255,.12);
+}
+.admin-item-info strong{
+  display:block;
+  font-size:13px;
+  color:#fff;
+}
+.admin-item-info small{
+  display:block;
+  font-size:11px;
+  color:#aaa;
+  margin-top:2px;
+}
+.admin-item-badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  margin-top:5px;
+}
+.admin-pill{
+  font-size:9.5px;
+  font-weight:800;
+  padding:2px 7px;
+  border-radius:999px;
+  background:#252525;
+  color:#ccc;
+}
+.admin-pill.pub{background:rgba(32,201,107,.16);color:#4ee591;border:1px solid rgba(32,201,107,.35)}
+.admin-pill.draft{background:rgba(255,193,7,.14);color:#ffd166;border:1px solid rgba(255,193,7,.3)}
+.admin-pill.feat{background:rgba(255,122,26,.18);color:var(--orange2);border:1px solid rgba(255,122,26,.4)}
+.admin-item-ctrls{
+  grid-column:1 / -1;
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  border-top:1px solid rgba(255,255,255,.07);
+  padding-top:8px;
+}
+.admin-mini-btn{
+  padding:5px 9px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,.14);
+  background:#222;
+  color:#eee;
+  font-size:11px;
+  font-weight:700;
+  cursor:pointer;
+}
+.admin-mini-btn:hover{border-color:var(--orange);color:#fff}
+.admin-mini-btn.del:hover{background:var(--danger);border-color:#ff758f;color:#fff}
+.admin-status-msg{
+  font-size:11.5px;
+  color:var(--orange2);
+  margin:4px 0 0;
+  min-height:16px;
+}
+@media(max-width:440px){
+  .admin-row-2{grid-template-columns:1fr}
+  .admin-item{grid-template-columns:76px 1fr}
+  .admin-item-thumb{width:76px;height:48px}
+}
+
+
+/* Modal Mídias (Notícias • Reportagens • Publicações) */
+.midias-modal{
+  width:min(100%,660px);
+  max-height:88vh;
+}
+.midias-subtitle{
+  color:var(--orange2);
+  text-transform:uppercase;
+  letter-spacing:1.8px;
+  font-size:10.5px;
+  font-weight:800;
+  margin:0 0 14px;
+}
+.midias-list{
+  display:grid;
+  gap:12px;
+}
+.midia-card{
+  border:1px solid var(--line);
+  border-radius:17px;
+  background:linear-gradient(145deg,#181818,#101010);
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:138px 1fr;
+  gap:14px;
+  padding:12px;
+  cursor:pointer;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease;
+  text-align:left;
+}
+.midia-card:hover,.midia-card:focus-visible{
+  transform:translateY(-2px);
+  border-color:var(--orange);
+  background:#1f1f1f;
+  box-shadow:0 10px 24px rgba(255,122,26,.22);
+  outline:none;
+}
+.midia-thumb{
+  width:138px;
+  height:92px;
+  border-radius:12px;
+  object-fit:cover;
+  background:#0a0a0a;
+  border:1px solid rgba(255,255,255,.1);
+  display:block;
+}
+.midia-card-body{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:6px;
+}
+.midia-meta-top{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+  font-size:10.5px;
+  color:var(--orange2);
+  font-weight:700;
+}
+.midia-date{
+  color:var(--muted);
+  font-weight:600;
+}
+.midia-card-title{
+  margin:0;
+  font-size:14.5px;
+  font-weight:850;
+  line-height:1.3;
+  color:var(--white);
+}
+.midia-card-desc{
+  margin:0;
+  font-size:12px;
+  color:#c8c8c8;
+  line-height:1.45;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.midia-card-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-top:4px;
+}
+.midia-preview-hint{
+  font-size:10.5px;
+  color:var(--muted);
+}
+.midia-access-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:7px 12px;
+  border-radius:10px;
+  border:1px solid var(--orange2);
+  background:linear-gradient(135deg,var(--orange),#e86505);
+  color:#fff;
+  font-size:10.5px;
+  font-weight:900;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+  cursor:pointer;
+}
+.midia-access-btn:hover{
+  background:linear-gradient(135deg,var(--orange2),var(--orange));
+}
+
+/* Modal Prévia da Publicação */
+.midia-preview-modal{
+  width:min(100%,480px);
+  z-index:42;
+}
+.midia-preview-backdrop{
+  z-index:42;
+}
+.midia-preview-img{
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  border-radius:14px;
+  border:1px solid var(--line);
+  margin-bottom:12px;
+  background:#0c0c0c;
+  display:block;
+}
+.midia-preview-source{
+  font-size:11px;
+  font-weight:800;
+  color:var(--orange2);
+  margin-bottom:4px;
+}
+.midia-preview-date{
+  font-size:11px;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+
+.admin-tabs{
+  flex-wrap:wrap;
+}
+.admin-fetch-row{
+  display:flex;
+  gap:8px;
+}
+.admin-fetch-row input{
+  flex:1;
+}
+.admin-card-preview{
+  margin-top:8px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:12px;
+  background:#151515;
+}
+.admin-card-preview-label{
+  font-size:10.5px;
+  font-weight:800;
+  color:var(--orange2);
+  text-transform:uppercase;
+  letter-spacing:.8px;
+  margin-bottom:8px;
+}
+
+@media(max-width:480px){
+  .midia-card{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+  .midia-thumb{
+    width:100%;
+    height:150px;
+  }
+}
+
+
+.admin-pass-wrap{
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+.admin-pass-wrap input{
+  padding-right:42px;
+}
+.admin-eye-btn{
+  position:absolute;
+  right:6px;
+  top:50%;
+  transform:translateY(-50%);
+  width:32px;
+  height:32px;
+  border-radius:8px;
+  border:1px solid transparent;
+  background:transparent;
+  color:#bbb;
+  font-size:15px;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  transition:color .18s ease,background .18s ease,border-color .18s ease;
+}
+.admin-eye-btn:hover,.admin-eye-btn:focus-visible{
+  color:var(--orange2);
+  background:rgba(255,122,26,.14);
+  border-color:rgba(255,122,26,.4);
+  outline:none;
+}
+
+
+/* Prévia de Mensagem WhatsApp nos Contatos */
+.wa-preview-box{
+  margin-top:14px;
+  padding:14px;
+  border-radius:16px;
+  background:linear-gradient(145deg,#141414,#0c0c0c);
+  border:1px solid rgba(255,122,26,.45);
+  box-shadow:0 10px 26px rgba(0,0,0,.55);
+  animation:reveal .2s ease-out;
+}
+.wa-preview-box[hidden]{display:none}
+.wa-preview-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:8px;
+  font-size:11px;
+  color:var(--orange2);
+  font-weight:800;
+}
+.wa-preview-meta{
+  font-size:11px;
+  color:#b5b5b5;
+  margin-bottom:10px;
+  padding:7px 10px;
+  border-radius:10px;
+  background:#1b1b1b;
+  border:1px solid rgba(255,255,255,.07);
+}
+.wa-bubble-text{
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:13px;
+  line-height:1.52;
+  color:#f3f3f3;
+  background:#192720;
+  border:1px solid rgba(32,201,107,.35);
+  border-radius:14px;
+  padding:12px;
+  white-space:pre-line;
+  margin-bottom:12px;
+}
+.wa-preview-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.wa-send-btn{
+  flex:1;
+  min-width:160px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:11px 14px;
+  border-radius:12px;
+  border:1px solid #4ee591;
+  background:linear-gradient(135deg,#20c96b,#128c7e);
+  color:#ffffff;
+  font-size:12.5px;
+  font-weight:900;
+  cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+.wa-send-btn:hover,.wa-send-btn:focus-visible{
+  transform:translateY(-1px);
+  box-shadow:0 8px 20px rgba(32,201,107,.38);
+  filter:brightness(1.06);
+  outline:none;
+}
+
+/* Seção de Atalhos para Celular e Computador */
+.shortcut-bar{
+  margin-top:16px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px;
+}
+.shortcut-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:10px 12px;
+  border-radius:13px;
+  border:1px solid rgba(255,122,26,.42);
+  background:linear-gradient(135deg,#1d1d1d,#121212);
+  color:#f7f7f7;
+  font-size:11.5px;
+  font-weight:800;
+  cursor:pointer;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.shortcut-btn:hover,.shortcut-btn:focus-visible{
+  transform:translateY(-2px);
+  border-color:var(--orange);
+  background:#242424;
+  box-shadow:0 8px 20px rgba(255,122,26,.28);
+  outline:none;
+}
+.shortcut-btn:active{
+  transform:scale(.98);
+  background:rgba(255,122,26,.18);
+}
+.shortcut-featured-card{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:11px;
+  border-radius:14px;
+  background:#171717;
+  border:1px solid rgba(255,122,26,.35);
+  margin-bottom:12px;
+}
+.shortcut-featured-card img{
+  width:56px;
+  height:56px;
+  border-radius:12px;
+  object-fit:cover;
+  border:1.5px solid var(--orange);
+  flex:0 0 56px;
+}
+.shortcut-featured-card strong{display:block;font-size:13.5px;color:#fff}
+.shortcut-featured-card small{display:block;font-size:11px;color:var(--orange2);margin-top:2px}
+.shortcut-grid-actions{
+  display:grid;
+  gap:8px;
+  margin-top:10px;
+}
+.shortcut-guide-box{
+  margin-top:12px;
+  padding:11px 12px;
+  border-radius:12px;
+  background:#141414;
+  border:1px solid rgba(255,255,255,.09);
+  font-size:11.5px;
+  color:#d2d2d2;
+  line-height:1.5;
+}
+
+/* Aprimoramentos do Painel Administrativo */
+.admin-tabs{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(118px,1fr));
+  gap:7px;
+  margin:12px 0 16px;
+  border-bottom:1px solid var(--line);
+  padding-bottom:12px;
+}
+.admin-tab-btn{
+  padding:8px 10px;
+  border-radius:11px;
+  border:1px solid var(--line);
+  background:#181818;
+  color:#ccc;
+  font-size:11.5px;
+  font-weight:800;
+  cursor:pointer;
+  transition:all .18s ease;
+}
+.admin-tab-btn:hover,.admin-tab-btn:focus-visible{
+  border-color:var(--orange);
+  color:#fff;
+  transform:translateY(-1px);
+  outline:none;
+}
+.admin-tab-btn.active{
+  background:linear-gradient(135deg,var(--orange),#e86505);
+  border-color:var(--orange2);
+  color:#fff;
+  box-shadow:0 6px 16px rgba(255,122,26,.32);
+}
+.admin-btn-primary:hover,.admin-btn-primary:focus-visible{
+  transform:translateY(-1px);
+  box-shadow:0 8px 20px rgba(255,122,26,.42);
+  outline:none;
+}
+.admin-btn-secondary:hover,.admin-btn-secondary:focus-visible{
+  border-color:var(--orange);
+  color:#fff;
+  background:#2a2a2a;
+  outline:none;
+}
+.admin-mini-btn:active,.admin-btn-primary:active,.admin-btn-secondary:active{
+  transform:scale(.97);
+}
+.admin-section-box{
+  border:1px solid rgba(255,122,26,.25);
+  border-radius:15px;
+  padding:13px;
+  background:#141414;
+  display:grid;
+  gap:10px;
+}
+.admin-section-title{
+  margin:0;
+  font-size:13px;
+  font-weight:900;
+  color:var(--orange2);
+  text-transform:uppercase;
+  letter-spacing:.7px;
+}
+.admin-field textarea{
+  width:100%;
+  min-height:84px;
+  padding:10px 12px;
+  border-radius:11px;
+  border:1px solid rgba(255,255,255,.15);
+  background:#121212;
+  color:#fff;
+  font-family:inherit;
+  font-size:12.5px;
+  line-height:1.45;
+  resize:vertical;
+}
+.admin-field textarea:focus{
+  outline:none;
+  border-color:var(--orange);
+  box-shadow:0 0 0 2px rgba(255,122,26,.22);
+}
+.admin-pill.trash{
+  background:rgba(230,57,70,.18);
+  color:#ff8fa3;
+  border:1px solid rgba(230,57,70,.42);
+}
+.admin-subbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-bottom:4px;
+}
+.admin-panel-footer{
+  margin-top:18px;
+  padding-top:14px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:#8d8d8d;
+  font-size:10px;
+}
+.admin-panel-footer strong{color:var(--orange2)}
+@media(max-width:440px){
+  .shortcut-bar{grid-template-columns:1fr}
+}
+
+
+/* Ajuste adaptativo inteligente para imagens de Mídias (inclusive posts verticais/quadrados do Instagram sem corte) */
+.midia-thumb-wrap{
+  position:relative;
+  width:138px;
+  height:96px;
+  border-radius:12px;
+  overflow:hidden;
+  background:#0d0d0d;
+  border:1px solid rgba(255,255,255,.12);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.midia-thumb-bg{
+  position:absolute;
+  inset:-12px;
+  width:calc(100% + 24px);
+  height:calc(100% + 24px);
+  object-fit:cover;
+  filter:blur(12px) brightness(.45) saturate(1.2);
+  transform:scale(1.1);
+  pointer-events:none;
+}
+.midia-thumb-fg{
+  position:relative;
+  z-index:1;
+  max-width:100%;
+  max-height:100%;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  display:block;
+  border-radius:6px;
+}
+.midia-preview-stage{
+  position:relative;
+  width:100%;
+  min-height:210px;
+  max-height:340px;
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  margin-bottom:12px;
+  background:#0b0b0b;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.midia-preview-stage-bg{
+  position:absolute;
+  inset:-16px;
+  width:calc(100% + 32px);
+  height:calc(100% + 32px);
+  object-fit:cover;
+  filter:blur(16px) brightness(.42) saturate(1.2);
+  pointer-events:none;
+}
+.midia-preview-stage-fg{
+  position:relative;
+  z-index:1;
+  max-width:100%;
+  max-height:340px;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  display:block;
+}
+@media(max-width:480px){
+  .midia-thumb-wrap{
+    width:100%;
+    height:165px;
+  }
+}
+
+/* Ícones SVG ultra-realistas nas abas e controles do Painel Admin */
+.tab-ico{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:16px;
+  height:16px;
+  vertical-align:-3px;
+  margin-right:4px;
+}
+.tab-ico svg{width:16px;height:16px;display:block}
+.admin-tabs{
+  grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+}
+
+</style>
+</head>
+<body>
+
+
+<div class="share-toast" id="shareToast" role="status">Link oficial copiado!</div>
+
+<main class="page">
+<header class="hero">
+<div aria-label="Foto oficial do vocalista Igor Almeida" class="brand-logo"><img alt="Igor Almeida, vocalista da COMANDO 7" src="Imagens e Logos/igor_perfil_e_favicon.jpg"/></div>
+<div class="eyebrow">A Página Oficial</div><h1>COMANDO <span>7</span></h1>
+<p class="tagline">Pagodão • Arrochadeira • O Comandante do Grave na Voz</p>
+<button aria-controls="mangaModal" aria-expanded="false" class="origin-btn" id="openMangaBtn" title="Clique para conhecer a história de Manga (MG)" type="button">📍 Natural de Manga — MG</button>
+</header>
+
+<div class="section-label">Conheça a Banda</div>
+<nav aria-label="Navegação principal" class="links">
+<button aria-expanded="false" aria-label="Abrir Biografia da Banda COMANDO 7" class="link-card" data-panel="biografia" type="button"><span class="icon-box bio-emblem"><img alt="Símbolo COMANDO 7" src="Imagens e Logos/logo_biografia.png"/></span><span class="link-copy"><span class="link-title">Biografia da Banda</span><span class="link-sub">História, Vocalista e Identidade Musical</span></span><span class="arrow">＋</span></button>
+<button aria-expanded="false" class="link-card" data-panel="musicas" type="button"><span class="icon-box light">♫</span><span class="link-copy"><span class="link-title">Músicas Autorais</span><span class="link-sub">Conheça e Acesse Nosso Repertório</span></span><span class="arrow">＋</span></button>
+<button aria-expanded="false" class="link-card" data-modal-open="midiasModal" id="openMidiasBtn" type="button"><span class="icon-box media-pro" aria-hidden="true"><svg viewBox="0 0 44 44"><defs><linearGradient id="mmBase" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2c2c30"/><stop offset="55%" stop-color="#141416"/><stop offset="100%" stop-color="#070708"/></linearGradient><linearGradient id="mmGoldOrange" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffc178"/><stop offset="50%" stop-color="#ff7a1a"/><stop offset="100%" stop-color="#b83b00"/></linearGradient><linearGradient id="mmSheet" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#d4d4d8"/></linearGradient><linearGradient id="mmMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f4f4f5"/><stop offset="100%" stop-color="#71717a"/></linearGradient></defs><rect x="1" y="1" width="42" height="42" rx="13" fill="url(#mmBase)" stroke="#ff7a1a" stroke-width="1.4"/><!-- Cartão de Texto / Reportagem --><rect x="7" y="9" width="19" height="23" rx="3.2" fill="url(#mmSheet)" stroke="#18181b" stroke-width="1.1"/><rect x="10" y="12.5" width="9" height="2.2" rx="1.1" fill="#ff7a1a"/><line x1="10" y1="17.2" x2="23" y2="17.2" stroke="#3f3f46" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="20.4" x2="21.5" y2="20.4" stroke="#52525b" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="23.6" x2="18.5" y2="23.6" stroke="#71717a" stroke-width="1.5" stroke-linecap="round"/><!-- Player de Vídeo em Destaque --><rect x="18" y="14" width="19" height="13.5" rx="3.5" fill="url(#mmGoldOrange)" stroke="#111" stroke-width="1.2"/><polygon points="25.5,18 31.2,20.75 25.5,23.5" fill="#ffffff"/><!-- Microfone / Áudio Realista --><rect x="27.2" y="24.2" width="5.6" height="8.2" rx="2.8" fill="url(#mmMetal)" stroke="#111" stroke-width="1"/><path d="M25.2 29.8a4.8 4.8 0 0 0 9.6 0" fill="none" stroke="#ff9a45" stroke-width="1.6" stroke-linecap="round"/><line x1="30" y1="34.6" x2="30" y2="37" stroke="#f4f4f5" stroke-width="1.6" stroke-linecap="round"/><line x1="27.6" y1="37" x2="32.4" y2="37" stroke="#f4f4f5" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="link-copy"><span class="link-title">Mídias</span><span class="link-sub">Notícias • Reportagens • Publicações</span></span><span class="arrow">↗</span></button>
+</nav>
+<!-- Nova Seção: FOTOS DOS SHOWS (abaixo de Músicas Autorais, alimentada dinamicamente) -->
+<section aria-labelledby="fotosShowsHeading" class="shows-gallery-section" hidden id="fotosShowsSection">
+  <div class="section-label" id="fotosShowsHeading">Fotos dos Shows</div>
+  <div class="shows-gallery-grid" id="showsGalleryGrid"></div>
+</section>
+
+
+<div aria-hidden="true" class="panel-backdrop" id="panelBackdrop"><div aria-label="Informações da COMANDO 7" aria-modal="true" class="panel-dialog" role="dialog"><button aria-label="Fechar" class="panel-close" id="closePanel" type="button">×</button>
+<section class="content-card" hidden="" id="biografia">
+<h2>Trajetória <em>| COMANDO 7</em></h2>
+<p>Natural de Manga, no Norte de Minas Gerais, a COMANDO 7 desenvolve um trabalho musical voltado ao pagodão e à arrochadeira. A banda construiu sua identidade a partir da combinação desses ritmos, levando aos palcos um repertório que reúne músicas próprias e canções populares que fazem parte de suas apresentações.</p>
+<p>O vocalista <strong>Igor Almeida</strong> está à frente do projeto e conduz as apresentações, dando voz ao repertório e representando a banda nos shows. A produção artística é realizada em parceria com a <strong>WJ Produções</strong>, com uma estrutura preparada para atender festas populares, eventos municipais, palcos e trios.</p>
+<p>A trajetória da COMANDO 7 inclui apresentações em sua cidade de origem e em outras localidades de Minas Gerais e da Bahia. Entre os registros públicos estão os festejos de Manga, o Carnaval de São João da Ponte e a programação do Encontro das Águas e dos Amigos, em Carinhanha. Em 2026, a banda também integrou a programação comemorativa pelos 103 anos de Manga.</p>
+<p>O catálogo da banda reúne lançamentos desde 2023, com faixas como <strong>Brota Brota</strong>, <strong>Ciclo Vicioso</strong>, <strong>Vida Noturna</strong>, <strong>Cafofo</strong>, <strong>Resto É Resto</strong> e <strong>Galopa</strong>, além de trabalhos mais recentes, como <strong>Contra Mão</strong>, <strong>Prioridade</strong> e <strong>Ela Quer Suar</strong>. Os lançamentos estão disponíveis em plataformas digitais, ampliando o acesso do público à música da COMANDO 7.</p>
+
+<!-- Foto do cantor na Biografia abaixo do texto -->
+<div class="bio-singer-showcase">
+  <div class="bio-singer-frame">
+    <img alt="Igor Almeida — Vocalista da COMANDO 7" onerror="if(!this.dataset.f1){this.dataset.f1=1;this.src='Imagens e Logos/foto_igor_biografia_banda.jpg';}else{this.onerror=null;this.src='Imagens e Logos/igor_perfil_e_favicon.jpg';}" src="Imagens e Logos/foto_igor_biografia.jpg"/>
+  </div>
+  <div class="bio-singer-caption">Igor Almeida • Vocalista Oficial</div>
+</div>
+
+<div class="stats">
+<div class="stat"><strong id="statMembersVal">“14”</strong><span id="statMembersLbl">Integrantes Na Formação</span></div>
+<div class="stat">
+  <div class="stat-row-ig">
+    <strong id="statSingerVal">Igor Almeida</strong>
+    <a aria-label="Perfil Oficial do Vocalista Igor Almeida no Instagram" class="stat-ig-link" data-tooltip="Clique e acesse o Perfil Oficial do Vocalista" href="https://www.instagram.com/igoralmeidaoriginal/" id="statSingerIgLink" rel="noopener noreferrer" target="_blank" title="Clique e acesse o Perfil Oficial do Vocalista">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><defs><linearGradient id="igBioSinger" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#ffb000"/><stop offset=".48" stop-color="#e1306c"/><stop offset="1" stop-color="#833ab4"/></linearGradient></defs><rect fill="url(#igBioSinger)" height="20" rx="6" width="20" x="2" y="2"/><rect fill="none" height="11.4" rx="3.4" stroke="white" stroke-width="1.8" width="11.4" x="6.3" y="6.3"/><circle cx="12" cy="12" fill="none" r="2.7" stroke="white" stroke-width="1.8"/><circle cx="17.2" cy="6.9" fill="white" r="1"/></svg>
+    </a>
+  </div>
+  <span id="statSingerLbl">Vocalista Da COMANDO 7</span>
+</div>
+<div class="stat"><strong id="statGenre1Val">Pagodão</strong><span id="statGenre1Lbl">Uma Das Vertentes Musicais</span></div>
+<div class="stat"><strong id="statGenre2Val">Arrochadeira</strong><span id="statGenre2Lbl">Uma Das Marcas Do Repertório</span></div>
+<div aria-controls="mangaModal" aria-expanded="false" class="stat stat-clickable" id="openMangaStatBtn" role="button" tabindex="0" title="Clique para conhecer a história de Manga (MG)">
+  <strong id="statCityVal">Manga (MG)</strong>
+  <span class="manga-hint">Cidade De Origem • Ver História ↗</span>
+</div>
+<div class="stat">
+  <div class="stat-row-ig">
+    <strong id="statProdVal">WJ Produções</strong>
+    <a aria-label="Perfil Oficial da Empresa WJ Produções no Instagram" class="stat-ig-link" data-tooltip="Clique e acesse o Perfil Oficial da Empresa" href="https://www.instagram.com/wj_producoes.of/" id="statProdIgLink" rel="noopener noreferrer" target="_blank" title="Clique e acesse o Perfil Oficial da Empresa">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><defs><linearGradient id="igBioWj" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#ffb000"/><stop offset=".48" stop-color="#e1306c"/><stop offset="1" stop-color="#833ab4"/></linearGradient></defs><rect fill="url(#igBioWj)" height="20" rx="6" width="20" x="2" y="2"/><rect fill="none" height="11.4" rx="3.4" stroke="white" stroke-width="1.8" width="11.4" x="6.3" y="6.3"/><circle cx="12" cy="12" fill="none" r="2.7" stroke="white" stroke-width="1.8"/><circle cx="17.2" cy="6.9" fill="white" r="1"/></svg>
+    </a>
+  </div>
+  <span id="statProdLbl">Produção Artística</span>
+</div>
+</div>
+</section>
+
+<section class="content-card" hidden="" id="musicas">
+<h2>Nossas <em>Músicas</em></h2>
+<p>Selecione Uma Faixa Para Ouvir. Priorizamos O Sua Música, Que Permite Acesso Direto Aos Lançamentos; Quando Não Há Link Individual Confirmado, Acesse O Catálogo Oficial Da Banda Nas Plataformas Digitais.</p>
+<div class="music-list">
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/bloquinho-5-0" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Bloquinho 5.0" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/tvhSUYUn0ujTAAQIprqn-9fr8vk%3D/240x240/filters%3Aformat%28webp%29/45543982/5222384/cd_cover.jpg"/><span>Bloquinho 5.0</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/ce-que-sabe" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Ce Que Sabe" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/LsWZV1u9QCDnvYf7B9oIdEwHH1o%3D/240x240/filters%3Aformat%28webp%29/45543982/5197859/cd_cover.jpg"/><span>Ce Que Sabe</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/ela-quer-suar" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Ela Quer Suar" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/rNfn47ULFaqo9v3F-aI1-A9_0Os%3D/240x240/filters%3Aformat%28webp%29/45543982/5178433/cd_cover.jpg"/><span>Ela Quer Suar</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/comando-7-2026-ep-de-verao" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Contra Mão" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/qq-ReB6PeaXVzAxrRluzHmpgQYY%3D/240x240/filters%3Aformat%28webp%29/45543982/5054188/cd_cover.png"/><span>Contra Mão</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/comando-7-2026-ep-de-verao" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Prioridade" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/qq-ReB6PeaXVzAxrRluzHmpgQYY%3D/240x240/filters%3Aformat%28webp%29/45543982/5054188/cd_cover.png"/><span>Prioridade</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/ce-ta-doido" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Cê Tá Doido" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/vXK2qcXocbubKHn-yjFhklEnlV4%3D/240x240/filters%3Aformat%28webp%29/45543982/4855864/cd_cover.jpg"/><span>Cê Tá Doido</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/tubaroes-comando-7" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Tubarões" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/1-HzziyV-zz3RVrSH8JxfbRE6_8%3D/240x240/filters%3Aformat%28webp%29/45543982/4826140/cd_cover.jpg"/><span>Tubarões</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/bloquinho-4-0-comando-7" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Bloquinho 4.0" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/syWTpAm75wN9EPQIVIpBFFnO4To%3D/240x240/filters%3Aformat%28webp%29/45543982/4769984/cd_cover.jpg"/><span>Bloquinho 4.0</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/tropa-do-oruam-comando7" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Tropa do Oruam" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/LxYGIWca2s1982mYgIu7StCUECM%3D/240x240/filters%3Aformat%28webp%29/45543982/4679156/cd_cover.jpg"/><span>Tropa do Oruam</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/musicas-carnaval-2025" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Músicas Carnaval 2025" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/zhRTxilT-Dx-_ABcNL6pjMSSQm8%3D/240x240/filters%3Aformat%28webp%29/45543982/4661391/cd_cover.jpg"/><span>Músicas Carnaval 2025</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+<a class="music-item" href="https://suamusica.com.br/igordiasIP/galopa" rel="noopener noreferrer" target="_blank"><img alt="Capa oficial de Galopa" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="https://images.suamusica.com.br/BVnS48rv4PpaCPOicNVKtBeqGP4%3D/240x240/filters%3Aformat%28webp%29/45543982/4654873/cd_cover.jpg"/><span>Galopa</span><small class="track-platform">Sua Música</small><span class="play">↗</span></a>
+</div>
+<div class="note">Cada faixa abre o lançamento correspondente no Sua Música, com a capa oficial do respectivo single ou projeto. Nos casos de faixas do mesmo EP, o link direciona para a página do EP que reúne as músicas.</div>
+</section></div></div>
+
+<div class="section-label">Redes Sociais</div>
+<div aria-label="Redes sociais da banda" class="social-row" id="publicSocialRow">
+<a aria-label="Instagram da COMANDO 7" class="social-tile" href="https://www.instagram.com/comando7_original/" rel="noopener noreferrer" target="_blank" title="Instagram">
+<svg aria-hidden="true" viewBox="0 0 24 24"><defs><linearGradient id="ig2" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#ffb000"></stop><stop offset=".48" stop-color="#e1306c"></stop><stop offset="1" stop-color="#833ab4"></stop></linearGradient></defs><rect fill="url(#ig2)" height="20" rx="6" width="20" x="2" y="2"></rect><rect fill="none" height="11.4" rx="3.4" stroke="white" stroke-width="1.8" width="11.4" x="6.3" y="6.3"></rect><circle cx="12" cy="12" fill="none" r="2.7" stroke="white" stroke-width="1.8"></circle><circle cx="17.2" cy="6.9" fill="white" r="1"></circle></svg></a>
+<a aria-label="Facebook da COMANDO 7" class="social-tile" href="https://www.facebook.com/share/18oHn5BuWR/" rel="noopener noreferrer" target="_blank" title="Facebook">
+<svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.875 11.85v-8.38H7.08V12h3.045V9.35c0-3 1.79-4.66 4.52-4.66 1.31 0 2.68.24 2.68.24v2.95h-1.51c-1.49 0-1.95.93-1.95 1.88V12h3.32l-.53 3.47h-2.79v8.38A12 12 0 0 0 24 12z"/></svg></a>
+<a aria-label="TikTok da COMANDO 7" class="social-tile" href="https://www.tiktok.com/@comando7oficial" rel="noopener noreferrer" target="_blank" title="TikTok">
+<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2h3c.2 2.1 1.3 3.6 3 4.4v3.1a9 9 0 0 1-3-1.1v6.8a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.2a3.1 3.1 0 1 0 2 2.9z" fill="#25f4ee"></path><path d="M12.5 3h3c.2 2.1 1.3 3.6 3 4.4v3.1a9 9 0 0 1-3-1.1v6.8a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.2a3.1 3.1 0 1 0 2 2.9z" fill="#fe2c55"></path><path d="M13.2 2h3c.2 2.1 1.3 3.6 3 4.4v3.1a9 9 0 0 1-3-1.1v6.8a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.2a3.1 3.1 0 1 0 2 2.9z" fill="white"></path></svg></a>
+</div>
+
+<div class="section-label">Ouça Nas Plataformas Digitais</div>
+<div aria-label="Plataformas digitais da COMANDO 7" class="social-row platforms" id="publicPlatformsRow">
+<a aria-label="Spotify" class="social-tile" href="https://open.spotify.com/user/31lpfn73xa3q4giqr226odiuiyo4?si=UdObJbatQW6yBVYZ7O9JNQ&utm_source=copy-link" rel="noopener noreferrer" target="_blank" title="Spotify"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="#1DB954" r="10"/><path d="M16.6 16.2c-.2.3-.6.4-.9.2-2.4-1.5-5.5-1.8-9.1-1-.4.1-.7-.1-.8-.5-.1-.4.1-.7.5-.8 3.9-.9 7.3-.5 10.1 1.2.3.2.4.6.2.9zm1.2-2.7c-.2.4-.7.5-1.1.3-2.8-1.7-7-2.2-10.3-1.2-.4.1-.9-.1-1-.5-.1-.4.1-.9.5-1 3.8-1.1 8.4-.6 11.6 1.4.4.2.5.7.3 1zm.1-2.8C14.6 8.7 9 8.5 5.8 9.5c-.5.2-1-.1-1.2-.6-.2-.5.1-1 .6-1.2 3.7-1.1 9.8-.9 13.7 1.4.5.3.6.9.3 1.3-.3.4-.8.6-1.3.3z" fill="#111"/></svg></a>
+<a aria-label="Apple Music" class="social-tile" href="https://music.apple.com/us/artist/banda-comando-7/1766575134" rel="noopener noreferrer" target="_blank" title="Apple Music"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16.7 2.2v14.1a3.1 3.1 0 1 1-1.5-2.7V6.1l-7 1.5v10.1a3.1 3.1 0 1 1-1.5-2.7V6.4z" fill="#fa243c"></path></svg></a>
+<a aria-label="Amazon Music" class="social-tile" href="https://music.amazon.com/artists/B0CQ3S6B8K/banda-comando-7" rel="noopener noreferrer" target="_blank" title="Amazon Music"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 16.8c5.4 3.6 12.5 3.4 17.6-.4.7-.5 1.4.4.7 1-5.3 4.6-13.5 4.5-19-.1-.7-.6-.1-1.1.7-.5M18 4.2c1.4-.2 2.4.4 2.4 1.8v7.1c0 .7-.5 1.1-1.1 1.1-.5 0-.9-.4-.9-1v-.6c-.8 1-1.8 1.6-3.2 1.6-1.7 0-2.9-1-2.9-2.6 0-2.1 1.9-3.2 5.9-3.5v-.5c0-1-.5-1.4-1.5-1.4-.8 0-1.6.3-2.5.8-.5.3-1 .1-1.2-.3-.2-.4 0-.9.4-1.1 1.4-.8 2.8-1.2 4.6-1.4" fill="#25a9e0"></path></svg></a>
+<a aria-label="Sua Música" class="social-tile" href="https://suamusica.com.br/igordiasIP" rel="noopener noreferrer" target="_blank" title="Sua Música"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="#f5a623" r="10"></circle><path d="M8 7v7.2a2.2 2.2 0 1 0 1.8 2.2V10l6.2-1.5v4.7a2.2 2.2 0 1 0 1.8 2.2V5z" fill="#171717"></path></svg></a>
+<a aria-label="YouTube" class="social-tile" href="https://youtube.com/@comando7384" rel="noopener noreferrer" target="_blank" title="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24"><rect fill="#ff0033" height="14" rx="4" width="20" x="2" y="5"></rect><path d="m10 9 5 3-5 3z" fill="white"></path></svg></a>
+</div>
+
+<div class="section-label">Shows e Contratações</div>
+<div class="links">
+<button class="link-card" id="openContacts" type="button"><span class="icon-box">✆</span><span class="link-copy"><span class="link-title">Fale com Nossa Equipe</span><span class="link-sub">Escolha o Contato Para Shows, Produção e Informações</span></span><span class="arrow">›</span></button>
+<a aria-label="E-mail oficial da COMANDO 7" class="link-card email-placeholder" id="publicEmailCard" href="#email"><span class="icon-box outline">✉</span><span class="link-copy"><span class="link-title" id="publicEmailTitle">E-mail</span><span class="link-sub" id="publicEmailSub">Endereço de E-mail Será Inserido Posteriormente</span></span><span class="arrow" id="publicEmailArrow">＋</span></a>
+</div>
+
+<!-- Barra de Compartilhamento na Parte Inferior -->
+<section aria-label="Compartilhar página da COMANDO 7" class="share-section">
+  <div class="section-label" style="margin-top:0">Compartilhe a Página</div>
+  <div class="share-dock">
+    <!-- Instagram -->
+    <button aria-label="Compartilhar no Instagram" class="share-btn" data-share="instagram" title="Compartilhar no Instagram" type="button">
+      <svg viewBox="0 0 32 32"><defs><linearGradient id="igDock" x1="0" x2="1" y1="1" y2="0"><stop offset="0%" stop-color="#ffb000"/><stop offset="48%" stop-color="#e1306c"/><stop offset="100%" stop-color="#833ab4"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#igDock)"/><rect x="6.5" y="6.5" width="19" height="19" rx="5.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="16" cy="16" r="4.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="22.2" cy="9.8" r="1.4" fill="#fff"/></svg>
+    </button>
+    <!-- WhatsApp -->
+    <button aria-label="Compartilhar no WhatsApp" class="share-btn" data-share="whatsapp" title="Compartilhar no WhatsApp" type="button">
+      <svg viewBox="0 0 32 32"><defs><linearGradient id="waReal" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#25D366"/><stop offset="100%" stop-color="#128C7E"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#waReal)"/><path fill="#fff" d="M16 6.5a9.4 9.4 0 0 0-8.1 14.2L6.6 25.5l5-1.3A9.4 9.4 0 1 0 16 6.5zm0 17.2a7.7 7.7 0 0 1-3.9-1.1l-.3-.2-3 .8.8-2.9-.2-.3A7.7 7.7 0 1 1 16 23.7zm4.2-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1a6.3 6.3 0 0 1-1.9-1.2 7 7 0 0 1-1.3-1.6c-.1-.2 0-.4.1-.5l.4-.4.2-.4c.1-.1 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.1.9 2.3a9.2 9.2 0 0 0 3.5 3.1c.5.2.9.4 1.2.5.5.2 1 .1 1.3.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg>
+    </button>
+    <!-- Facebook -->
+    <button aria-label="Compartilhar no Facebook" class="share-btn" data-share="facebook" title="Compartilhar no Facebook" type="button">
+      <svg viewBox="0 0 32 32"><defs><linearGradient id="fbReal" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#18ACFE"/><stop offset="100%" stop-color="#0163E0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#fbReal)"/><path fill="#fff" d="M20.5 17.2l.6-3.9h-3.7v-2.5c0-1.1.5-2.1 2.2-2.1h1.7V5.4s-1.5-.3-3-.3c-3.1 0-5.1 1.9-5.1 5.2v3H9.8v3.9h3.4V27h4.2v-9.8h3.1z"/></svg>
+    </button>
+    <!-- X / Twitter -->
+    <button aria-label="Compartilhar no X (Twitter)" class="share-btn" data-share="x" title="Compartilhar no X" type="button">
+      <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0f1419"/><path fill="#fff" d="M18.1 14.3L24.6 6.8h-1.5l-5.7 6.5-4.5-6.5H7.7l6.8 9.9-6.8 7.9h1.5l6-6.9 4.8 6.9h5.2l-7.1-10.3zm-2.1 2.4l-.7-1-5.5-7.8h2.4l4.4 6.3.7 1 5.8 8.2h-2.4l-4.7-6.7z"/></svg>
+    </button>
+    <!-- Telegram -->
+    <button aria-label="Compartilhar no Telegram" class="share-btn" data-share="telegram" title="Compartilhar no Telegram" type="button">
+      <svg viewBox="0 0 32 32"><defs><linearGradient id="tgReal" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#37AEE2"/><stop offset="100%" stop-color="#1E96C8"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#tgReal)"/><path fill="#fff" d="M24.2 8.7L6.9 15.4c-1.2.5-1.2 1.1-.2 1.4l4.4 1.4 10.3-6.5c.5-.3.9-.1.6.2l-8.3 7.5-.3 4.6c.5 0 .7-.2.9-.4l2.2-2.1 4.5 3.3c.8.5 1.4.2 1.6-.8l2.9-13.8c.3-1.2-.5-1.7-1.3-1.5z"/></svg>
+    </button>
+    <!-- Copiar Link -->
+    <button aria-label="Copiar Link da Página" class="share-btn" data-share="copy" title="Copiar Link da Página" type="button">
+      <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#ff7a1a"/><path fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M13.5 18.5a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4l-1.8 1.8M18.5 13.5a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.8-1.8"/></svg>
+    </button>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <a aria-label="Acessar Instagram Oficial da WJ Produções" class="footer-logo-link" href="https://www.instagram.com/wj_producoes.of/" rel="noopener noreferrer" target="_blank" title="Clique e acesse o Perfil Oficial da WJ Produções">
+    <img alt="Logo WJ Produções" src="Imagens e Logos/logo_wjproducoes_rodapé.png"/>
+  </a>
+  <br/><strong>COMANDO 7</strong><br/>Música, Atitude e Identidade.<br/><span id="copyrightLine">© <span id="copyrightYear">2026</span> · Direitos Reservados WJ Produções - IR Produções</span>
+  <br/><button aria-controls="adminModal" aria-expanded="false" class="admin-footer-link" id="openAdminBtn" type="button">Área Administrativa</button>
+</footer>
+</main>
+
+<!-- Modal Biografia de Manga (MG) -->
+<div aria-hidden="true" aria-labelledby="mangaTitle" aria-modal="true" class="modal-backdrop" id="mangaModal" role="dialog">
+<div class="modal">
+  <div class="modal-head">
+    <h2 id="mangaTitle">Manga <em>| Minas Gerais</em></h2>
+    <button aria-label="Fechar janela de Manga (MG)" class="close" id="closeMangaBtn" type="button">×</button>
+  </div>
+  <div id="mangaModalBody">
+    <p><strong>História e Origem:</strong> Localizada no extremo Norte de Minas Gerais, às margens do majestoso Rio São Francisco, <strong>Manga</strong> teve suas origens ligadas às rotas fluviais dos bandeirantes e barranqueiros que navegavam pelo Velho Chico entre Minas e a Bahia. Seu povoamento consolidou-se a partir da Fazenda Manga, ponto estratégico de pouso e comércio ribeirinho, emancipando-se politicamente em <strong>7 de setembro de 1923</strong>.</p>
+    <p><strong>Cultura e Tradições:</strong> Com forte identidade barranqueira e sertaneja, Manga respira música, festa popular e hospitalidade. A cidade é palco tradicional de grandes celebrações como o aniversário do município, festas juninas, encontros culturais às margens do São Francisco e eventos musicais que reúnem moradores e visitantes de toda a região norte-mineira e do sudoeste baiano.</p>
+    <p><strong>Características e Curiosidades:</strong> Situada na microrregião de Januária, Manga destaca-se pela economia voltada à agropecuária, pesca artesanal e comércio regional, além da proximidade com áreas de preservação ambiental como o <em>Parque Nacional Cavernas do Peruaçu</em> e o <em>Parque Estadual Mata Seca</em>. O nome da cidade remete tanto às antigas mangueiras frondosas que sombreadam a região quanto ao termo "manga" usado pelos antigos tropeiros para designar áreas cercadas de pastagem junto ao rio.</p>
+  </div>
+</div>
+</div>
+
+<!-- Modal Contatos -->
+<style>
+  #contactModal .contact-option strong {
+    color: #f97316 !important;
+  }
+</style>
+<div aria-hidden="true" aria-labelledby="modalTitle" aria-modal="true" class="modal-backdrop" id="contactModal" role="dialog">
+<div class="modal">
+<div class="modal-head"><h2 id="modalTitle">Contatos Da COMANDO 7</h2><button aria-label="Fechar" class="close" id="closeContacts" type="button">×</button></div>
+<p class="modal-intro">Escolha o responsável para abrir uma conversa direta pelo WhatsApp.</p>
+<button class="contact-option" data-wa-contact="ian" data-wa-name="Ian Raniere" data-wa-phone="5577999405419" style="width:100%;text-align:left;cursor:pointer" type="button"><span class="wa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a9.8 9.8 0 0 0-8.4 14.8L2.3 22l5.4-1.4A10 10 0 1 0 12 2m0 17.9a8 8 0 0 1-4.1-1.1l-.3-.2-3.2.8.9-3.1-.2-.3A8 8 0 1 1 12 19.9m4.4-6c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-2-1.2 7.2 7.2 0 0 1-1.4-1.8c-.1-.2 0-.3.1-.4l.4-.5.2-.4c.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.4a9.6 9.6 0 0 0 3.7 3.3c.5.2.9.4 1.2.5.5.2 1 .2 1.3.1.4-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3" fill="currentColor"></path></svg></span><span><strong>Ian Raniere</strong><small>Representante Comercial e Produção Técnica<br/>(77) 99940-5419</small></span><span class="go">›</span></button>
+<button class="contact-option" data-wa-contact="jhean" data-wa-name="Jhean Mota" data-wa-phone="5538992705931" style="width:100%;text-align:left;cursor:pointer" type="button"><span class="wa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a9.8 9.8 0 0 0-8.4 14.8L2.3 22l5.4-1.4A10 10 0 1 0 12 2m0 17.9a8 8 0 0 1-4.1-1.1l-.3-.2-3.2.8.9-3.1-.2-.3A8 8 0 1 1 12 19.9m4.4-6c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-2-1.2 7.2 7.2 0 0 1-1.4-1.8c-.1-.2 0-.3.1-.4l.4-.5.2-.4c.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.4a9.6 9.6 0 0 0 3.7 3.3c.5.2.9.4 1.2.5.5.2 1 .2 1.3.1.4-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3" fill="currentColor"></path></svg></span><span><strong>Jhean Mota</strong><small>Empresário<br/>(38) 99270-5931</small></span><span class="go">›</span></button>
+<div class="wa-preview-box" hidden id="waPreviewBox">
+  <div class="wa-preview-top">
+    <span>PRÉVIA DA MENSAGEM • WHATSAPP</span>
+    <button class="admin-mini-btn" id="closeWaPreviewBtn" type="button">Fechar Prévia</button>
+  </div>
+  <div class="wa-preview-meta" id="waPreviewMeta"></div>
+  <div class="wa-bubble-text" id="waPreviewText"></div>
+  <div class="wa-preview-actions">
+    <button class="wa-send-btn" id="waConfirmSendBtn" type="button">Abrir no WhatsApp ↗</button>
+    <button class="admin-btn-secondary" id="waCopyMsgBtn" type="button">Copiar Texto</button>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+<!-- Modal MÍDIAS (Notícias • Reportagens • Publicações) -->
+<div aria-hidden="true" aria-labelledby="midiasModalTitle" aria-modal="true" class="modal-backdrop" id="midiasModal" role="dialog">
+<div class="modal midias-modal">
+  <div class="modal-head">
+    <h2 id="midiasModalTitle">MÍ<em>DIAS</em></h2>
+    <button aria-label="Fechar janela de Mídias" class="close" id="closeMidiasBtn" type="button">×</button>
+  </div>
+  <div class="midias-subtitle">NOTÍCIAS • REPORTAGENS • PUBLICAÇÕES</div>
+  <div class="midias-list" id="midiasPublicList"></div>
+</div>
+</div>
+
+<!-- Modal Prévia de Publicação -->
+<div aria-hidden="true" aria-labelledby="midiaPreviewTitle" aria-modal="true" class="modal-backdrop midia-preview-backdrop" id="midiaPreviewModal" role="dialog">
+<div class="modal midia-preview-modal">
+  <div class="modal-head">
+    <h2 id="midiaPreviewTitle">Prévia da <em>Publicação</em></h2>
+    <button aria-label="Fechar prévia da publicação" class="close" id="closeMidiaPreviewBtn" type="button">×</button>
+  </div>
+  <div class="midia-preview-stage">
+    <img alt="" aria-hidden="true" class="midia-preview-stage-bg" id="mpImgBg" src=""/>
+    <img alt="" class="midia-preview-stage-fg" id="mpImg" onerror="this.onerror=null;this.src='Imagens e Logos/capa_galeria_fotos.png';document.getElementById('mpImgBg').src='Imagens e Logos/capa_galeria_fotos.png';" src=""/>
+  </div>
+  <div class="midia-preview-source" id="mpSource"></div>
+  <div class="midia-preview-date" id="mpDate"></div>
+  <h3 class="show-gallery-title" id="mpHeadline" style="margin-bottom:8px"></h3>
+  <p id="mpDesc"></p>
+  <a class="gallery-cta-btn" id="mpExternalLink" rel="noopener noreferrer" target="_blank">
+    <span>ACESSAR PUBLICAÇÃO</span>
+    <span>↗</span>
+  </a>
+</div>
+</div>
+
+<!-- Modal Área Administrativa (Autenticação + Gerenciamento de Galerias) -->
+<div aria-hidden="true" aria-labelledby="adminModalTitle" aria-modal="true" class="modal-backdrop" id="adminModal" role="dialog">
+<div class="modal admin-modal">
+  <div class="modal-head">
+    <h2 id="adminModalTitle">Área <em>Administrativa</em></h2>
+    <button aria-label="Fechar Área Administrativa" class="close" id="closeAdminBtn" type="button">×</button>
+  </div>
+
+  <!-- Tela de Login -->
+  <form class="admin-form" id="adminLoginForm">
+    <p class="modal-intro">Acesso restrito aos responsáveis autorizados da WJ Produções e COMANDO 7.</p>
+    <div class="admin-field">
+      <label for="adminUser">Usuário</label>
+      <input autocomplete="username" id="adminUser" placeholder="Digite seu usuário" required type="text"/>
+    </div>
+    <div class="admin-field">
+      <label for="adminPass">Senha</label>
+      <div class="admin-pass-wrap">
+        <input autocomplete="current-password" id="adminPass" placeholder="Digite sua senha" required type="password"/>
+        <button aria-label="Mostrar ou ocultar senha" class="admin-eye-btn" id="toggleAdminPassBtn" title="Mostrar ou ocultar senha" type="button">👁</button>
+      </div>
+    </div>
+    <div class="admin-actions">
+      <button class="admin-btn-primary" type="submit">Entrar no Painel</button>
+    </div>
+    <div class="admin-status-msg" id="adminLoginMsg"></div>
+  </form>
+
+  <!-- Painel Autenticado -->
+  <div hidden id="adminDashboard">
+    <div class="admin-tabs">
+      <button class="admin-tab-btn active" data-admin-tab="form" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4" fill="#ff7a1a"/><circle cx="8.5" cy="9.5" r="2" fill="#fff"/><path d="M4 18l5.5-5.5 4 4 3-3L20 18z" fill="#18181b"/></svg></span>Nova Galeria</button>
+      <button class="admin-tab-btn" data-admin-tab="list" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="9" height="8" rx="2" fill="#ff9a45"/><rect x="13" y="3" width="9" height="8" rx="2" fill="#e5e7eb"/><rect x="2" y="13" width="9" height="8" rx="2" fill="#e5e7eb"/><rect x="13" y="13" width="9" height="8" rx="2" fill="#ff7a1a"/></svg></span>Galerias (<span id="adminCount">0</span>)</button>
+      <button class="admin-tab-btn" data-admin-tab="midias-form" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="4" fill="#27272a" stroke="#ff7a1a" stroke-width="1.5"/><polygon points="10,8 16,12 10,16" fill="#ff7a1a"/></svg></span>Nova Mídia</button>
+      <button class="admin-tab-btn" data-admin-tab="midias-list" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="#f4f4f5"/><rect x="6" y="7" width="6" height="5" rx="1" fill="#ff7a1a"/><line x1="14" y1="8.5" x2="18" y2="8.5" stroke="#18181b" stroke-width="1.6"/><line x1="6" y1="15" x2="18" y2="15" stroke="#3f3f46" stroke-width="1.6"/></svg></span>Mídias (<span id="adminMidiasCount">0</span>)</button>
+      <button class="admin-tab-btn" data-admin-tab="trash" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.2 13a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7z" fill="#e63946"/><rect x="4" y="4" width="16" height="2.4" rx="1.2" fill="#f4f4f5"/><rect x="9" y="2" width="6" height="2" rx="1" fill="#ff9a45"/></svg></span>Lixeira (<span id="adminTrashCount">0</span>)</button>
+      <button class="admin-tab-btn" data-admin-tab="bio-edit" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="#ff9a45"/><path d="M4 20c0-4.2 3.6-7 8-7s8 2.8 8 7" fill="#f4f4f5"/></svg></span>Bio &amp; Cidade</button>
+      <button class="admin-tab-btn" data-admin-tab="music-edit" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#18181b" stroke="#ff7a1a" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="#ff7a1a"/><path d="M13 6v6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></span>Músicas</button>
+      <button class="admin-tab-btn" data-admin-tab="links-edit" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4" fill="#20c96b"/><path d="M8 12h8M12 8l4 4-4 4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>Redes &amp; E-mail</button>
+      <button class="admin-tab-btn" data-admin-tab="brand-edit" type="button"><span class="tab-ico"><svg viewBox="0 0 24 24"><polygon points="12,2 15,9 22,9.5 16.5,14 18.2,21 12,17.2 5.8,21 7.5,14 2,9.5 9,9" fill="#ff7a1a"/></svg></span>Logos &amp; Atalho</button>
+      <button class="admin-btn-secondary" id="adminLogoutBtn" type="button">Sair</button>
+    </div>
+
+    <!-- Aba Formulário Galeria (Criar / Editar) -->
+    <form class="admin-form" id="galleryForm">
+      <input id="editGalleryId" type="hidden"/>
+      <div class="admin-field">
+        <label for="evName">Nome do Evento *</label>
+        <input id="evName" placeholder="Ex.: COMANDO 7 EM MANGA – MG" required type="text"/>
+      </div>
+      <div class="admin-row-2">
+        <div class="admin-field">
+          <label for="evCity">Cidade *</label>
+          <input id="evCity" placeholder="Ex.: Manga" required type="text"/>
+        </div>
+        <div class="admin-field">
+          <label for="evState">Estado *</label>
+          <input id="evState" maxlength="2" placeholder="MG" required type="text"/>
+        </div>
+      </div>
+      <div class="admin-field">
+        <label for="evPhotographer">Fotógrafo ou Responsável pelas Imagens *</label>
+        <input id="evPhotographer" placeholder="Ex.: Pablo Gondim Fotografia" required type="text"/>
+      </div>
+      <div class="admin-field">
+        <label for="evUrl">Link Externo da Galeria de Fotos *</label>
+        <input id="evUrl" placeholder="https://..." required type="url"/>
+      </div>
+      <div class="admin-field">
+        <label for="evCoverFile">Fotografia de Capa (Seleção Manual do Celular ou Computador) *</label>
+        <div class="admin-file-box">
+          <input accept="image/*" id="evCoverFile" type="file"/>
+          <div class="admin-preview-box" id="evPreviewBox">
+            <img alt="Prévia da capa selecionada" id="evPreviewImg" src=""/>
+          </div>
+        </div>
+      </div>
+      <label class="admin-check-row">
+        <input checked id="evFeatured" type="checkbox"/>
+        <span>Destacar galeria na página principal</span>
+      </label>
+      <div class="admin-actions">
+        <button class="admin-btn-primary" id="saveGalleryBtn" type="submit">Publicar Galeria</button>
+        <button class="admin-btn-secondary" hidden id="cancelEditBtn" type="button">Cancelar Edição</button>
+      </div>
+      <div class="admin-status-msg" id="adminFormMsg"></div>
+    </form>
+
+    <!-- Aba Listagem e Gerenciamento de Galerias -->
+    <div class="admin-list" hidden id="adminGalleryList"></div>
+
+    <!-- Aba Gerenciar Mídias (Cadastro + Busca Automática + Edição Manual + Prévia) -->
+    <form class="admin-form" hidden id="midiaForm">
+      <input id="editMidiaId" type="hidden"/>
+      <div class="admin-field">
+        <label for="mdUrl">Link da Notícia, Reportagem ou Post do Instagram/Rede Social *</label>
+        <div class="admin-fetch-row">
+          <input id="mdUrl" placeholder="https://..." required type="url"/>
+          <button class="admin-btn-secondary" id="autoFetchMidiaBtn" type="button">Buscar Dados</button>
+        </div>
+      </div>
+      <div class="admin-field">
+        <label for="mdTitle">Título da Matéria / Publicação *</label>
+        <input id="mdTitle" placeholder="Título original ou manual" required type="text"/>
+      </div>
+      <div class="admin-row-2">
+        <div class="admin-field">
+          <label for="mdSource">Veículo / Portal / Fonte *</label>
+          <input id="mdSource" placeholder="Ex.: Alerta Bahia ou @paginadenoticias (Instagram)" required type="text"/>
+        </div>
+        <div class="admin-field">
+          <label for="mdDate">Data</label>
+          <input id="mdDate" placeholder="Ex.: 08/09/2026" type="text"/>
+        </div>
+      </div>
+      <div class="admin-field">
+        <label for="mdDesc">Breve Descrição</label>
+        <input id="mdDesc" placeholder="Resumo breve da publicação..." type="text"/>
+      </div>
+      <div class="admin-field">
+        <label for="mdCoverInput">Imagem de Destaque (URL ou Upload Manual do Dispositivo)</label>
+        <div class="admin-file-box">
+          <input id="mdCoverUrl" placeholder="URL da imagem de destaque (opcional se enviar arquivo)" style="margin-bottom:8px" type="url"/>
+          <input accept="image/*" id="mdCoverFile" type="file"/>
+        </div>
+      </div>
+
+      <div class="admin-card-preview">
+        <div class="admin-card-preview-label">Prévia do Cartão na Seção Mídias</div>
+        <div id="midiaCardLivePreview"></div>
+      </div>
+
+      <label class="admin-check-row">
+        <input checked id="mdPublished" type="checkbox"/>
+        <span>Publicar imediatamente na seção Mídias</span>
+      </label>
+      <div class="admin-actions">
+        <button class="admin-btn-primary" id="saveMidiaBtn" type="submit">Salvar Publicação</button>
+        <button class="admin-btn-secondary" hidden id="cancelMidiaEditBtn" type="button">Cancelar Edição</button>
+      </div>
+      <div class="admin-status-msg" id="adminMidiaMsg"></div>
+    </form>
+
+    <!-- Aba Lista de Mídias Cadastradas -->
+    <div class="admin-list" hidden id="adminMidiasList"></div>
+
+    <!-- Aba Lixeira (Galerias e Mídias Excluídas -> Restaurar ou Apagar Definitivo) -->
+    <div class="admin-list" hidden id="adminTrashList"></div>
+
+    <!-- Aba Editar Biografia, Cartões da Banda, Fotos e Biografia da Cidade -->
+    <form class="admin-form" hidden id="adminBioForm">
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">Texto da Biografia da Banda</h3>
+        <div class="admin-field">
+          <label for="bioP1">Parágrafo 1 — Origem e Estilo</label>
+          <textarea id="bioP1"></textarea>
+        </div>
+        <div class="admin-field">
+          <label for="bioP2">Parágrafo 2 — Vocalista e Produção</label>
+          <textarea id="bioP2"></textarea>
+        </div>
+        <div class="admin-field">
+          <label for="bioP3">Parágrafo 3 — Trajetória e Palcos</label>
+          <textarea id="bioP3"></textarea>
+        </div>
+        <div class="admin-field">
+          <label for="bioP4">Parágrafo 4 — Catálogo e Lançamentos</label>
+          <textarea id="bioP4"></textarea>
+        </div>
+      </div>
+
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">Cartões da Biografia (Integrantes, Vocalista, Ritmos, Cidade &amp; Produtora)</h3>
+        <div class="admin-row-2" style="grid-template-columns:1fr 1fr">
+          <div class="admin-field">
+            <label for="editStatMembers">Número de Integrantes</label>
+            <input id="editStatMembers" placeholder="“14”" type="text"/>
+          </div>
+          <div class="admin-field">
+            <label for="editStatCity">Cidade de Origem</label>
+            <input id="editStatCity" placeholder="Manga (MG)" type="text"/>
+          </div>
+        </div>
+        <div class="admin-row-2" style="grid-template-columns:1fr 1fr">
+          <div class="admin-field">
+            <label for="editStatSinger">Nome do Vocalista</label>
+            <input id="editStatSinger" placeholder="Igor Almeida" type="text"/>
+          </div>
+          <div class="admin-field">
+            <label for="editStatSingerIg">Instagram do Vocalista (Link)</label>
+            <input id="editStatSingerIg" placeholder="https://www.instagram.com/..." type="url"/>
+          </div>
+        </div>
+        <div class="admin-row-2" style="grid-template-columns:1fr 1fr">
+          <div class="admin-field">
+            <label for="editStatGenre1">Vertente Musical 1</label>
+            <input id="editStatGenre1" placeholder="Pagodão" type="text"/>
+          </div>
+          <div class="admin-field">
+            <label for="editStatGenre2">Vertente Musical 2</label>
+            <input id="editStatGenre2" placeholder="Arrochadeira" type="text"/>
+          </div>
+        </div>
+        <div class="admin-row-2" style="grid-template-columns:1fr 1fr">
+          <div class="admin-field">
+            <label for="editStatProd">Produtora Artística</label>
+            <input id="editStatProd" placeholder="WJ Produções" type="text"/>
+          </div>
+          <div class="admin-field">
+            <label for="editStatProdIg">Instagram da Produtora (Link)</label>
+            <input id="editStatProdIg" placeholder="https://www.instagram.com/..." type="url"/>
+          </div>
+        </div>
+      </div>
+
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">Biografia da Cidade (Manga — MG)</h3>
+        <div class="admin-field">
+          <label for="cityTitleInput">Título do Modal da Cidade</label>
+          <input id="cityTitleInput" placeholder="Manga | Minas Gerais" type="text"/>
+        </div>
+        <div class="admin-field">
+          <label for="cityP1">Parágrafo 1 — História e Origem</label>
+          <textarea id="cityP1"></textarea>
+        </div>
+        <div class="admin-field">
+          <label for="cityP2">Parágrafo 2 — Cultura e Tradições</label>
+          <textarea id="cityP2"></textarea>
+        </div>
+        <div class="admin-field">
+          <label for="cityP3">Parágrafo 3 — Características e Curiosidades</label>
+          <textarea id="cityP3"></textarea>
+        </div>
+      </div>
+
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">Foto de Perfil Principal &amp; Foto da Biografia</h3>
+        <div class="admin-field">
+          <label for="heroPhotoFile">Foto Principal do Topo (Perfil / Ícone / Destaque)</label>
+          <input accept="image/*" id="heroPhotoFile" type="file"/>
+        </div>
+        <div class="admin-field">
+          <label for="bioSingerPhotoFile">Foto do Vocalista na Biografia (foto_igor_biografia.jpg)</label>
+          <input accept="image/*" id="bioSingerPhotoFile" type="file"/>
+        </div>
+      </div>
+
+      <div class="admin-actions">
+        <button class="admin-btn-primary" type="submit">Salvar Biografia, Cidade &amp; Fotos</button>
+        <button class="admin-btn-secondary" id="resetBioBtn" type="button">Restaurar Padrão</button>
+      </div>
+      <div class="admin-status-msg" id="adminBioMsg"></div>
+    </form>
+
+    <!-- Aba Gerenciar Músicas (Adicionar Novas, Editar Existentes, Capa Real da Música, Excluir) -->
+    <div class="admin-form" hidden id="adminMusicTab">
+      <form class="admin-section-box" id="adminMusicForm">
+        <h3 class="admin-section-title" id="musicFormTitle">Adicionar / Editar Música</h3>
+        <input id="editMusicIndex" type="hidden"/>
+        <div class="admin-field">
+          <label for="msTitle">Nome da Música *</label>
+          <input id="msTitle" placeholder="Ex.: Novo Hit 2026" required type="text"/>
+        </div>
+        <div class="admin-field">
+          <label for="msUrl">Link da Música (Sua Música / Plataforma) *</label>
+          <input id="msUrl" placeholder="https://suamusica.com.br/..." required type="url"/>
+        </div>
+        <div class="admin-row-2" style="grid-template-columns:1fr 1fr">
+          <div class="admin-field">
+            <label for="msPlatform">Plataforma</label>
+            <input id="msPlatform" placeholder="Sua Música" type="text"/>
+          </div>
+          <div class="admin-field">
+            <label for="msCoverUrl">URL da Capa Oficial da Música</label>
+            <input id="msCoverUrl" placeholder="https://..." type="url"/>
+          </div>
+        </div>
+        <div class="admin-field">
+          <label for="msCoverFile">Ou Enviar Foto da Capa da Música (Celular / PC)</label>
+          <input accept="image/*" id="msCoverFile" type="file"/>
+        </div>
+        <div class="admin-actions">
+          <button class="admin-btn-primary" id="saveMusicBtn" type="submit">Salvar Música</button>
+          <button class="admin-btn-secondary" hidden id="cancelMusicEditBtn" type="button">Cancelar</button>
+        </div>
+      </form>
+      <div class="admin-status-msg" id="adminMusicMsg"></div>
+      <div class="admin-list" id="adminMusicList"></div>
+    </div>
+
+    <!-- Aba Redes Sociais, Plataformas Digitais & E-mail de Contato -->
+    <form class="admin-form" hidden id="adminLinksForm">
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">E-mail de Contato na Página Principal</h3>
+        <div class="admin-field">
+          <label for="contactEmailInput">Endereço de E-mail Oficial (deixe em branco para manter o aviso de inserção posterior)</label>
+          <input id="contactEmailInput" placeholder="contato@comando7.com.br" type="text"/>
+        </div>
+      </div>
+
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">Redes Sociais da Banda</h3>
+        <div class="admin-field">
+          <label for="socIgUrl">Instagram Oficial da Banda</label>
+          <input id="socIgUrl" type="url"/>
+        </div>
+        <div class="admin-field">
+          <label for="socFbUrl">Facebook Oficial da Banda</label>
+          <input id="socFbUrl" type="url"/>
+        </div>
+        <div class="admin-field">
+          <label for="socTtUrl">TikTok Oficial da Banda</label>
+          <input id="socTtUrl" type="url"/>
+        </div>
+      </div>
+
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">Plataformas Digitais (Editar Links ou Adicionar Nova)</h3>
+        <div id="adminPlatformsFields" style="display:grid;gap:8px"></div>
+        <div style="border-top:1px solid rgba(255,255,255,.08);padding-top:10px;margin-top:4px;display:grid;gap:8px">
+          <div class="admin-row-2" style="grid-template-columns:1fr 1fr">
+            <div class="admin-field">
+              <label for="newPlatName">Nova Plataforma (Nome)</label>
+              <input id="newPlatName" placeholder="Ex.: Deezer ou Palco MP3" type="text"/>
+            </div>
+            <div class="admin-field">
+              <label for="newPlatUrl">Link da Nova Plataforma</label>
+              <input id="newPlatUrl" placeholder="https://..." type="url"/>
+            </div>
+          </div>
+          <button class="admin-btn-secondary" id="addPlatformBtn" type="button">＋ Adicionar Plataforma Digital</button>
+        </div>
+      </div>
+
+      <div class="admin-actions">
+        <button class="admin-btn-primary" type="submit">Salvar Redes, Plataformas &amp; E-mail</button>
+      </div>
+      <div class="admin-status-msg" id="adminLinksMsg"></div>
+    </form>
+
+    <!-- Aba Identidade, Logo do Rodapé & Atalho pelo Navegador -->
+    <form class="admin-form" hidden id="adminBrandForm">
+      <div class="admin-section-box">
+        <h3 class="admin-section-title">Logo do Rodapé, Símbolo da Biografia e Direitos</h3>
+        <div class="admin-field">
+          <label for="footerLogoFile">Logo do Rodapé (WJ Produções — Upload ou URL)</label>
+          <input id="footerLogoUrl" placeholder="URL da logo do rodapé (opcional)" style="margin-bottom:6px" type="text"/>
+          <input accept="image/*" id="footerLogoFile" type="file"/>
+        </div>
+        <div class="admin-field">
+          <label for="bioEmblemFile">Ícone / Emblema da Biografia</label>
+          <input accept="image/*" id="bioEmblemFile" type="file"/>
+        </div>
+        <div class="admin-field">
+          <label for="featuredShortcutImg">Imagem de Destaque (Atalho do Navegador e Compartilhamento)</label>
+          <input id="featuredShortcutImg" placeholder="Imagens e Logos/igor_perfil_e_favicon.jpg" type="text"/>
+        </div>
+        <div class="admin-field">
+          <label for="copyrightTextInput">Texto de Direitos no Rodapé</label>
+          <input id="copyrightTextInput" type="text"/>
+        </div>
+      </div>
+
+      <div class="shortcut-guide-box">
+        <strong>Como instalar o atalho direto pelo navegador (com a foto do cantor):</strong><br/>
+        • <strong>No Computador (Chrome / Edge):</strong> Clique nos <strong>três pontinhos (⋮)</strong> no canto superior direito → <strong>Salvar e compartilhar</strong> → <strong>Criar atalho</strong> (ou <em>Instalar página como aplicativo</em>).<br/>
+        • <strong>No Celular (Android / iPhone):</strong> Toque nos <strong>três pontinhos (⋮)</strong> ou <strong>Compartilhar</strong> → <strong>Adicionar à tela inicial</strong>. O ícone já vai automaticamente com a foto oficial do Igor Almeida.
+      </div>
+
+      <div class="admin-actions">
+        <button class="admin-btn-primary" type="submit">Salvar Identidade &amp; Rodapé</button>
+      </div>
+      <div class="admin-status-msg" id="adminBrandMsg"></div>
+    </form>
+
+    <!-- Rodapé também dentro do Painel Administrativo -->
+    <div class="admin-panel-footer">
+      <strong>COMANDO 7</strong> • Painel Administrativo WJ Produções &amp; IR Produções
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+const panelButtons = document.querySelectorAll('[data-panel]');
+const panelBackdrop = document.getElementById('panelBackdrop');
+const closePanel = document.getElementById('closePanel');
+
+function closeInfoPanel(){
+  panelBackdrop.classList.remove('open');
+  panelBackdrop.setAttribute('aria-hidden','true');
+  document.querySelectorAll('.content-card').forEach(item=>item.hidden=true);
+  panelButtons.forEach(item=>{
+    item.setAttribute('aria-expanded','false');
+    item.querySelector('.arrow').textContent='＋';
+  });
+}
+
+panelButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const panel = document.getElementById(button.dataset.panel);
+    const alreadyOpen = !panel.hidden && panelBackdrop.classList.contains('open');
+    closeInfoPanel();
+    if(!alreadyOpen){
+      panel.hidden=false;
+      panelBackdrop.classList.add('open');
+      panelBackdrop.setAttribute('aria-hidden','false');
+      button.setAttribute('aria-expanded','true');
+      button.querySelector('.arrow').textContent='−';
+      closePanel.focus();
+    }
+  });
+});
+
+closePanel.addEventListener('click', closeInfoPanel);
+panelBackdrop.addEventListener('click', e => { if(e.target === panelBackdrop) closeInfoPanel(); });
+
+/* Controle da janela Biografia de Manga (MG) — abre pelo botão superior ou pelo card Manga (MG) na Biografia */
+const mangaModal = document.getElementById('mangaModal');
+const openMangaBtn = document.getElementById('openMangaBtn');
+const openMangaStatBtn = document.getElementById('openMangaStatBtn');
+const closeMangaBtn = document.getElementById('closeMangaBtn');
+let lastMangaTrigger = openMangaBtn;
+
+function toggleMangaModal(triggerEl){
+  const isOpen = mangaModal.classList.contains('open');
+  if(isOpen){
+    mangaModal.classList.remove('open');
+    mangaModal.setAttribute('aria-hidden','true');
+    openMangaBtn.setAttribute('aria-expanded','false');
+    if(openMangaStatBtn) openMangaStatBtn.setAttribute('aria-expanded','false');
+    if(lastMangaTrigger) lastMangaTrigger.focus();
+  } else {
+    if(triggerEl) lastMangaTrigger = triggerEl;
+    mangaModal.classList.add('open');
+    mangaModal.setAttribute('aria-hidden','false');
+    openMangaBtn.setAttribute('aria-expanded','true');
+    if(openMangaStatBtn) openMangaStatBtn.setAttribute('aria-expanded','true');
+    closeMangaBtn.focus();
+  }
+}
+
+openMangaBtn.addEventListener('click', () => toggleMangaModal(openMangaBtn));
+if(openMangaStatBtn){
+  openMangaStatBtn.addEventListener('click', () => toggleMangaModal(openMangaStatBtn));
+  openMangaStatBtn.addEventListener('keydown', e => {
+    if(e.key === 'Enter' || e.key === ' '){
+      e.preventDefault();
+      toggleMangaModal(openMangaStatBtn);
+    }
+  });
+}
+closeMangaBtn.addEventListener('click', () => {
+  if(mangaModal.classList.contains('open')) toggleMangaModal();
+});
+mangaModal.addEventListener('click', e => {
+  if(e.target === mangaModal) toggleMangaModal();
+});
+
+/* Modal de Contatos */
+const modal = document.getElementById('contactModal');
+const openContacts = () => {
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden','false');
+  document.getElementById('closeContacts').focus();
+};
+const closeContacts = () => {
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden','true');
+  document.getElementById('openContacts').focus();
+};
+document.getElementById('openContacts').addEventListener('click', openContacts);
+document.getElementById('closeContacts').addEventListener('click', closeContacts);
+modal.addEventListener('click', event => { if(event.target === modal) closeContacts(); });
+
+document.addEventListener('keydown', event => {
+  if(event.key === 'Escape'){
+    if(mangaModal.classList.contains('open')){
+      toggleMangaModal();
+      return;
+    }
+    if(modal.classList.contains('open')){
+      closeContacts();
+      return;
+    }
+    if(panelBackdrop.classList.contains('open')){
+      closeInfoPanel();
+    }
+  }
+});
+
+/* Compartilhamento Lateral Fixo */
+const shareToast = document.getElementById('shareToast');
+let toastTimer;
+function showShareToast(msg){
+  shareToast.textContent = msg;
+  shareToast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => shareToast.classList.remove('show'), 2200);
+}
+
+document.querySelectorAll('.share-btn').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const type = btn.dataset.share;
+    const pageUrl = encodeURIComponent(window.location.href);
+    const rawUrl = window.location.href;
+    const shareText = encodeURIComponent('Conheça a página oficial da banda COMANDO 7 — Pagodão e Arrochadeira de Manga (MG)!');
+
+    if(type === 'instagram'){
+      const plainShare = `Conheça a página oficial da banda COMANDO 7 — Pagodão e Arrochadeira de Manga (MG)! ${rawUrl}`;
+      try {
+        await navigator.clipboard.writeText(plainShare);
+      } catch (err) {
+        const tmp = document.createElement('input');
+        tmp.value = plainShare;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        document.body.removeChild(tmp);
+      }
+      if(navigator.share){
+        navigator.share({
+          title: 'COMANDO 7 | Página Oficial',
+          text: 'Conheça a página oficial da banda COMANDO 7 — Pagodão e Arrochadeira de Manga (MG)!',
+          url: rawUrl
+        }).catch(()=>{});
+      } else {
+        showShareToast('Link copiado! Cole nos Stories ou Direct do Instagram.');
+        setTimeout(() => {
+          window.open('https://www.instagram.com/', '_blank', 'noopener,noreferrer');
+        }, 700);
+      }
+    } else if(type === 'whatsapp'){
+      window.open(`https://api.whatsapp.com/send?text=${shareText}%20${pageUrl}`, '_blank', 'noopener,noreferrer');
+    } else if(type === 'facebook'){
+      window.open(`https://www.facebook.com/sharer/sharer.php?u=${pageUrl}`, '_blank', 'noopener,noreferrer');
+    } else if(type === 'x'){
+      window.open(`https://twitter.com/intent/tweet?text=${shareText}&url=${pageUrl}`, '_blank', 'noopener,noreferrer');
+    } else if(type === 'telegram'){
+      window.open(`https://t.me/share/url?url=${pageUrl}&text=${shareText}`, '_blank', 'noopener,noreferrer');
+    } else if(type === 'copy'){
+      try {
+        await navigator.clipboard.writeText(rawUrl);
+        showShareToast('Link oficial copiado!');
+      } catch (err) {
+        const tmp = document.createElement('input');
+        tmp.value = rawUrl;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        document.body.removeChild(tmp);
+        showShareToast('Link oficial copiado!');
+      }
+      if(navigator.share){
+        navigator.share({ title: document.title, text: 'COMANDO 7 | Página Oficial', url: rawUrl }).catch(()=>{});
+      }
+    }
+  });
+});
+
+/* ==========================================================================
+   GALERIA DE FOTOS DOS SHOWS & PAINEL ADMINISTRATIVO (CLOUDFLARE PAGES READY)
+   ========================================================================== */
+const INITIAL_GALLERIES = [
+  {
+    id: 'manga-mg-2026',
+    title: 'COMANDO 7 EM MANGA – MG',
+    city: 'Manga',
+    state: 'MG',
+    photographer: 'Pablo Gondim Fotografia',
+    url: 'https://pablogondimfotografia.wfolio.pro/disk/comando-7-6cw5v8',
+    cover: 'Imagens e Logos/capa_galeria_fotos.png',
+    featured: true,
+    published: true,
+    createdAt: 1770000000000
+  }
+];
+
+const STORAGE_KEY = 'comando7_galleries_v1';
+const SESSION_KEY = 'comando7_admin_token_v1';
+let galleriesCache = [];
+let pendingCoverDataUrl = '';
+
+function loadLocalGalleries(){
+  try{
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if(saved){
+      const parsed = JSON.parse(saved);
+      if(Array.isArray(parsed) && parsed.length) return parsed;
+    }
+  }catch(e){}
+  return [...INITIAL_GALLERIES];
+}
+
+function saveLocalGalleries(list){
+  try{
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+  }catch(e){}
+}
+
+async function fetchGalleries(){
+  try{
+    const res = await fetch('/api/galleries', { headers: { 'Accept': 'application/json' } });
+    if(res.ok){
+      const data = await res.json();
+      if(Array.isArray(data.galleries)){
+        galleriesCache = data.galleries;
+        saveLocalGalleries(galleriesCache);
+        renderPublicGalleries();
+        renderAdminGalleries();
+        return;
+      }
+    }
+  }catch(e){}
+  galleriesCache = loadLocalGalleries();
+  renderPublicGalleries();
+  renderAdminGalleries();
+}
+
+function escapeHtml(str){
+  return String(str || '').replace(/[&<>"']/g, s => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[s]));
+}
+
+function renderPublicGalleries(){
+  const section = document.getElementById('fotosShowsSection');
+  const grid = document.getElementById('showsGalleryGrid');
+  if(!section || !grid) return;
+
+  const published = galleriesCache
+    .filter(g => g && g.published)
+    .sort((a, b) => (b.featured - a.featured) || ((b.createdAt || 0) - (a.createdAt || 0)));
+
+  if(!published.length){
+    section.hidden = true;
+    grid.innerHTML = '';
+    return;
+  }
+
+  section.hidden = false;
+  grid.innerHTML = published.map(g => `
+    <article class="show-gallery-card">
+      <div class="show-gallery-cover-wrap">
+        <img alt="${escapeHtml(g.title)}" loading="lazy" onerror="this.onerror=null;this.src='Imagens e Logos/capa_galeria_fotos.png'" src="${escapeHtml(g.cover || 'Imagens e Logos/capa_galeria_fotos.png')}"/>
+        <span class="show-gallery-badge">📍 ${escapeHtml(g.city)} — ${escapeHtml(g.state)}</span>
+      </div>
+      <div class="show-gallery-body">
+        <h3 class="show-gallery-title">${escapeHtml(g.title)}</h3>
+        <div class="show-gallery-meta">
+          <span><strong>Fotógrafo:</strong> ${escapeHtml(g.photographer)}</span>
+        </div>
+        <a class="gallery-cta-btn" href="${escapeHtml(g.url)}" rel="noopener noreferrer" target="_blank">
+          <span>ACESSAR GALERIA DE FOTOS</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </article>
+  `).join('');
+}
+
+/* Controle do Modal Administrativo */
+const adminModal = document.getElementById('adminModal');
+const openAdminBtn = document.getElementById('openAdminBtn');
+const closeAdminBtn = document.getElementById('closeAdminBtn');
+const adminLoginForm = document.getElementById('adminLoginForm');
+const adminDashboard = document.getElementById('adminDashboard');
+const adminLoginMsg = document.getElementById('adminLoginMsg');
+const adminFormMsg = document.getElementById('adminFormMsg');
+const galleryForm = document.getElementById('galleryForm');
+const adminGalleryList = document.getElementById('adminGalleryList');
+const adminCount = document.getElementById('adminCount');
+const evCoverFile = document.getElementById('evCoverFile');
+const evPreviewBox = document.getElementById('evPreviewBox');
+const evPreviewImg = document.getElementById('evPreviewImg');
+const editGalleryId = document.getElementById('editGalleryId');
+const cancelEditBtn = document.getElementById('cancelEditBtn');
+const saveGalleryBtn = document.getElementById('saveGalleryBtn');
+
+function getAdminToken(){
+  try{ return sessionStorage.getItem(SESSION_KEY) || ''; }catch(e){ return ''; }
+}
+function setAdminToken(t){
+  try{
+    if(t) sessionStorage.setItem(SESSION_KEY, t);
+    else sessionStorage.removeItem(SESSION_KEY);
+  }catch(e){}
+}
+
+function updateAdminAuthView(){
+  const authed = Boolean(getAdminToken());
+  adminLoginForm.hidden = authed;
+  adminDashboard.hidden = !authed;
+  if(authed) renderAdminGalleries();
+}
+
+function openAdminModal(){
+  adminModal.classList.add('open');
+  adminModal.setAttribute('aria-hidden','false');
+  openAdminBtn.setAttribute('aria-expanded','true');
+  updateAdminAuthView();
+  closeAdminBtn.focus();
+}
+function closeAdminModal(){
+  adminModal.classList.remove('open');
+  adminModal.setAttribute('aria-hidden','true');
+  openAdminBtn.setAttribute('aria-expanded','false');
+  openAdminBtn.focus();
+}
+
+openAdminBtn.addEventListener('click', openAdminModal);
+closeAdminBtn.addEventListener('click', closeAdminModal);
+adminModal.addEventListener('click', e => { if(e.target === adminModal) closeAdminModal(); });
+
+/* Abas do Painel */
+document.querySelectorAll('[data-admin-tab]').forEach(tabBtn => {
+  tabBtn.addEventListener('click', () => {
+    document.querySelectorAll('[data-admin-tab]').forEach(b => b.classList.remove('active'));
+    tabBtn.classList.add('active');
+    const tab = tabBtn.dataset.adminTab;
+    galleryForm.hidden = tab !== 'form';
+    adminGalleryList.hidden = tab !== 'list';
+  });
+});
+
+/* Autenticação (valida no endpoint /api/admin/login do Cloudflare Pages Functions) */
+adminLoginForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  adminLoginMsg.textContent = 'Verificando credenciais...';
+  const username = document.getElementById('adminUser').value.trim();
+  const password = document.getElementById('adminPass').value;
+
+  try{
+    const res = await fetch('/api/admin/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ username, password })
+    });
+    if(res.ok){
+      const data = await res.json();
+      if(data && data.token){
+        setAdminToken(data.token);
+        adminLoginForm.reset();
+        adminLoginMsg.textContent = '';
+        updateAdminAuthView();
+        return;
+      }
+    }
+    if(res.status === 401 || res.status === 403){
+      adminLoginMsg.textContent = 'Usuário ou senha inválidos.';
+      return;
+    }
+  }catch(err){}
+
+  adminLoginMsg.textContent = 'Configure a função /api/admin/login no Cloudflare Pages com ADMIN_USER, ADMIN_PASS e ADMIN_SECRET (veja o guia de configuração).';
+});
+
+document.getElementById('adminLogoutBtn').addEventListener('click', () => {
+  setAdminToken('');
+  resetGalleryForm();
+  updateAdminAuthView();
+});
+
+/* Prévia manual de imagem do celular/computador */
+evCoverFile.addEventListener('change', () => {
+  const file = evCoverFile.files && evCoverFile.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    pendingCoverDataUrl = ev.target.result;
+    evPreviewImg.src = pendingCoverDataUrl;
+    evPreviewBox.classList.add('has-img');
+  };
+  reader.readAsDataURL(file);
+});
+
+function resetGalleryForm(){
+  galleryForm.reset();
+  editGalleryId.value = '';
+  pendingCoverDataUrl = '';
+  evPreviewImg.src = '';
+  evPreviewBox.classList.remove('has-img');
+  cancelEditBtn.hidden = true;
+  saveGalleryBtn.textContent = 'Publicar Galeria';
+  adminFormMsg.textContent = '';
+}
+cancelEditBtn.addEventListener('click', resetGalleryForm);
+
+async function syncGalleryMutation(method, payload){
+  const token = getAdminToken();
+  try{
+    const res = await fetch('/api/galleries', {
+      method,
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': 'Bearer ' + token
+      },
+      body: JSON.stringify(payload)
+    });
+    if(res.ok){
+      const data = await res.json();
+      if(Array.isArray(data.galleries)){
+        galleriesCache = data.galleries;
+        saveLocalGalleries(galleriesCache);
+        return true;
+      }
+    }
+  }catch(e){}
+  return false;
+}
+
+galleryForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  const id = editGalleryId.value;
+  const title = document.getElementById('evName').value.trim();
+  const city = document.getElementById('evCity').value.trim();
+  const state = document.getElementById('evState').value.trim().toUpperCase();
+  const photographer = document.getElementById('evPhotographer').value.trim();
+  const url = document.getElementById('evUrl').value.trim();
+  const featured = document.getElementById('evFeatured').checked;
+
+  const existing = galleriesCache.find(item => item.id === id);
+  const cover = pendingCoverDataUrl || (existing && existing.cover) || '';
+
+  if(!cover){
+    adminFormMsg.textContent = 'Selecione manualmente uma fotografia de capa antes de publicar.';
+    return;
+  }
+
+  adminFormMsg.textContent = 'Salvando galeria...';
+  const entry = {
+    id: id || ('show-' + Date.now()),
+    title,
+    city,
+    state,
+    photographer,
+    url,
+    cover,
+    featured,
+    published: existing ? existing.published : true,
+    createdAt: existing ? existing.createdAt : Date.now()
+  };
+
+  const synced = await syncGalleryMutation(id ? 'PUT' : 'POST', entry);
+  if(!synced){
+    if(id){
+      galleriesCache = galleriesCache.map(item => item.id === id ? entry : item);
+    } else {
+      galleriesCache.unshift(entry);
+    }
+    saveLocalGalleries(galleriesCache);
+  }
+
+  renderPublicGalleries();
+  renderAdminGalleries();
+  resetGalleryForm();
+  adminFormMsg.textContent = 'Galeria salva e publicada com sucesso!';
+});
+
+function renderAdminGalleries(){
+  if(!adminGalleryList) return;
+  const sorted = [...galleriesCache].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+  adminCount.textContent = sorted.length;
+
+  if(!sorted.length){
+    adminGalleryList.innerHTML = '<p class="modal-intro">Nenhuma galeria cadastrada no momento.</p>';
+    return;
+  }
+
+  adminGalleryList.innerHTML = sorted.map(g => `
+    <div class="admin-item">
+      <img alt="${escapeHtml(g.title)}" class="admin-item-thumb" onerror="this.onerror=null;this.src='Imagens e Logos/capa_galeria_fotos.png'" src="${escapeHtml(g.cover)}"/>
+      <div class="admin-item-info">
+        <strong>${escapeHtml(g.title)}</strong>
+        <small>${escapeHtml(g.city)} – ${escapeHtml(g.state)} • ${escapeHtml(g.photographer)}</small>
+        <div class="admin-item-badges">
+          <span class="admin-pill ${g.published ? 'pub' : 'draft'}">${g.published ? 'Publicada' : 'Oculta'}</span>
+          ${g.featured ? '<span class="admin-pill feat">Destaque</span>' : ''}
+        </div>
+      </div>
+      <div class="admin-item-ctrls">
+        <button class="admin-mini-btn" data-act="edit" data-id="${escapeHtml(g.id)}" type="button">Editar</button>
+        <button class="admin-mini-btn" data-act="toggle-pub" data-id="${escapeHtml(g.id)}" type="button">${g.published ? 'Despublicar' : 'Publicar'}</button>
+        <button class="admin-mini-btn" data-act="toggle-feat" data-id="${escapeHtml(g.id)}" type="button">${g.featured ? 'Remover Destaque' : 'Destacar'}</button>
+        <button class="admin-mini-btn del" data-act="delete" data-id="${escapeHtml(g.id)}" type="button">Excluir</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+adminGalleryList.addEventListener('click', async e => {
+  const btn = e.target.closest('[data-act]');
+  if(!btn) return;
+  const act = btn.dataset.act;
+  const id = btn.dataset.id;
+  const target = galleriesCache.find(g => g.id === id);
+  if(!target) return;
+
+  if(act === 'edit'){
+    editGalleryId.value = target.id;
+    document.getElementById('evName').value = target.title;
+    document.getElementById('evCity').value = target.city;
+    document.getElementById('evState').value = target.state;
+    document.getElementById('evPhotographer').value = target.photographer;
+    document.getElementById('evUrl').value = target.url;
+    document.getElementById('evFeatured').checked = Boolean(target.featured);
+    pendingCoverDataUrl = target.cover;
+    evPreviewImg.src = target.cover;
+    evPreviewBox.classList.add('has-img');
+    cancelEditBtn.hidden = false;
+    saveGalleryBtn.textContent = 'Salvar Alterações';
+    document.querySelector('[data-admin-tab="form"]').click();
+  } else if(act === 'toggle-pub'){
+    const updated = { ...target, published: !target.published };
+    const synced = await syncGalleryMutation('PUT', updated);
+    if(!synced){
+      galleriesCache = galleriesCache.map(g => g.id === id ? updated : g);
+      saveLocalGalleries(galleriesCache);
+    }
+    renderPublicGalleries();
+    renderAdminGalleries();
+  } else if(act === 'toggle-feat'){
+    const updated = { ...target, featured: !target.featured };
+    const synced = await syncGalleryMutation('PUT', updated);
+    if(!synced){
+      galleriesCache = galleriesCache.map(g => g.id === id ? updated : g);
+      saveLocalGalleries(galleriesCache);
+    }
+    renderPublicGalleries();
+    renderAdminGalleries();
+  } else if(act === 'delete'){
+    if(!confirm(`Deseja realmente excluir a galeria "${target.title}"?`)) return;
+    const synced = await syncGalleryMutation('DELETE', { id });
+    if(!synced){
+      galleriesCache = galleriesCache.filter(g => g.id !== id);
+      saveLocalGalleries(galleriesCache);
+    }
+    renderPublicGalleries();
+    renderAdminGalleries();
+  }
+});
+
+// Integrar Escape com adminModal
+document.addEventListener('keydown', event => {
+  if(event.key === 'Escape' && adminModal.classList.contains('open')){
+    closeAdminModal();
+  }
+});
+
+
+const toggleAdminPassBtn = document.getElementById('toggleAdminPassBtn');
+const adminPassInput = document.getElementById('adminPass');
+if(toggleAdminPassBtn && adminPassInput){
+  toggleAdminPassBtn.addEventListener('click', () => {
+    const isPwd = adminPassInput.type === 'password';
+    adminPassInput.type = isPwd ? 'text' : 'password';
+    toggleAdminPassBtn.textContent = isPwd ? '🙈' : '👁';
+    toggleAdminPassBtn.setAttribute('aria-label', isPwd ? 'Ocultar senha' : 'Mostrar senha');
+  });
+}
+
+if(openAdminBtn){
+  openAdminBtn.addEventListener('click', () => {
+    openAdminBtn.classList.add('clicked-highlight');
+    setTimeout(() => openAdminBtn.classList.remove('clicked-highlight'), 1200);
+  });
+}
+
+// Inicializar galerias e mídias ao carregar a página
+fetchGalleries();
+
+/* ==========================================================================
+   ANO AUTOMÁTICO NO RODAPÉ (2026 -> 2027+) & SEÇÃO MÍDIAS
+   ========================================================================== */
+(function updateCopyrightYear(){
+  const yearEl = document.getElementById('copyrightYear');
+  if(!yearEl) return;
+  const nowYear = new Date().getFullYear();
+  yearEl.textContent = nowYear > 2026 ? String(nowYear) : '2026';
+})();
+
+const INITIAL_MIDIAS = [
+  {
+    id: 'alerta-bahia-manga-103-2026',
+    title: 'Banda Comando 7 rouba a cena ao lado de Silvano Sales na festa dos 103 anos de Manga (MG)',
+    source: 'Alerta Bahia',
+    date: '08/09/2026',
+    description: 'Cobertura da apresentação da Banda Comando 7 na programação comemorativa dos 103 anos de Manga (MG), destacando a energia do grupo no palco.',
+    url: 'https://alertabahia.com.br/banda-comando-7-rouba-a-cena-ao-lado-de-silvano-sales-na-festa-dos-103-anos-de-manga-mg/',
+    cover: 'Imagens e Logos/capa_galeria_fotos.png',
+    published: true,
+    timestamp: 1788873600000
+  }
+];
+
+const MIDIAS_STORAGE_KEY = 'comando7_midias_v1';
+let midiasCache = [];
+let pendingMidiaCover = '';
+
+function parseDateToTs(dateStr){
+  if(!dateStr) return 0;
+  const brMatch = String(dateStr).trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if(brMatch){
+    return new Date(Number(brMatch[3]), Number(brMatch[2]) - 1, Number(brMatch[1])).getTime() || 0;
+  }
+  const p = Date.parse(dateStr);
+  return Number.isNaN(p) ? 0 : p;
+}
+
+function loadLocalMidias(){
+  try{
+    const saved = localStorage.getItem(MIDIAS_STORAGE_KEY);
+    if(saved){
+      const parsed = JSON.parse(saved);
+      if(Array.isArray(parsed) && parsed.length) return parsed;
+    }
+  }catch(e){}
+  return [...INITIAL_MIDIAS];
+}
+
+function saveLocalMidias(list){
+  try{
+    localStorage.setItem(MIDIAS_STORAGE_KEY, JSON.stringify(list));
+  }catch(e){}
+}
+
+async function fetchMidias(){
+  try{
+    const res = await fetch('/api/midias', { headers: { 'Accept': 'application/json' } });
+    if(res.ok){
+      const data = await res.json();
+      if(Array.isArray(data.midias)){
+        midiasCache = data.midias;
+        saveLocalMidias(midiasCache);
+        renderPublicMidias();
+        renderAdminMidias();
+        return;
+      }
+    }
+  }catch(e){}
+  midiasCache = loadLocalMidias();
+  renderPublicMidias();
+  renderAdminMidias();
+}
+
+function getSortedMidias(onlyPublished){
+  return [...midiasCache]
+    .filter(item => item && (!onlyPublished || item.published))
+    .sort((a, b) => {
+      const tsA = parseDateToTs(a.date) || (a.timestamp || 0);
+      const tsB = parseDateToTs(b.date) || (b.timestamp || 0);
+      return tsB - tsA;
+    });
+}
+
+const midiasModal = document.getElementById('midiasModal');
+const openMidiasBtn = document.getElementById('openMidiasBtn');
+const closeMidiasBtn = document.getElementById('closeMidiasBtn');
+const midiasPublicList = document.getElementById('midiasPublicList');
+
+const midiaPreviewModal = document.getElementById('midiaPreviewModal');
+const closeMidiaPreviewBtn = document.getElementById('closeMidiaPreviewBtn');
+
+function openMidiasModal(){
+  renderPublicMidias();
+  midiasModal.classList.add('open');
+  midiasModal.setAttribute('aria-hidden','false');
+  openMidiasBtn.setAttribute('aria-expanded','true');
+  closeMidiasBtn.focus();
+}
+function closeMidiasModal(){
+  midiasModal.classList.remove('open');
+  midiasModal.setAttribute('aria-hidden','true');
+  openMidiasBtn.setAttribute('aria-expanded','false');
+  openMidiasBtn.focus();
+}
+
+function openMidiaPreview(item){
+  const imgUrl = item.cover || 'Imagens e Logos/capa_galeria_fotos.png';
+  document.getElementById('mpImg').src = imgUrl;
+  document.getElementById('mpImgBg').src = imgUrl;
+  document.getElementById('mpImg').alt = item.title || '';
+  document.getElementById('mpSource').textContent = item.source || 'Publicação';
+  document.getElementById('mpDate').textContent = item.date ? `Data: ${item.date}` : '';
+  document.getElementById('mpHeadline').textContent = item.title || '';
+  document.getElementById('mpDesc').textContent = item.description || '';
+  const linkEl = document.getElementById('mpExternalLink');
+  linkEl.href = item.url || '#';
+  midiaPreviewModal.classList.add('open');
+  midiaPreviewModal.setAttribute('aria-hidden','false');
+  closeMidiaPreviewBtn.focus();
+}
+function closeMidiaPreview(){
+  midiaPreviewModal.classList.remove('open');
+  midiaPreviewModal.setAttribute('aria-hidden','true');
+  if(midiasModal.classList.contains('open')) closeMidiasBtn.focus();
+}
+
+openMidiasBtn.addEventListener('click', openMidiasModal);
+closeMidiasBtn.addEventListener('click', closeMidiasModal);
+midiasModal.addEventListener('click', e => { if(e.target === midiasModal) closeMidiasModal(); });
+closeMidiaPreviewBtn.addEventListener('click', closeMidiaPreview);
+midiaPreviewModal.addEventListener('click', e => { if(e.target === midiaPreviewModal) closeMidiaPreview(); });
+
+function renderPublicMidias(){
+  if(!midiasPublicList) return;
+  const list = getSortedMidias(true);
+  if(!list.length){
+    midiasPublicList.innerHTML = '<p class="modal-intro">Nenhuma publicação disponível no momento.</p>';
+    return;
+  }
+  midiasPublicList.innerHTML = list.map(item => `
+    <article class="midia-card" data-midia-id="${escapeHtml(item.id)}" role="button" tabindex="0">
+      <div class="midia-thumb-wrap">
+        <img alt="" aria-hidden="true" class="midia-thumb-bg" loading="lazy" src="${escapeHtml(item.cover || 'Imagens e Logos/capa_galeria_fotos.png')}"/>
+        <img alt="${escapeHtml(item.title)}" class="midia-thumb-fg" loading="lazy" onerror="this.onerror=null;this.src='Imagens e Logos/capa_galeria_fotos.png'" src="${escapeHtml(item.cover || 'Imagens e Logos/capa_galeria_fotos.png')}"/>
+      </div>
+      <div class="midia-card-body">
+        <div>
+          <div class="midia-meta-top">
+            <span>${escapeHtml(item.source || 'Fonte')}</span>
+            ${item.date ? `<span class="midia-date">• ${escapeHtml(item.date)}</span>` : ''}
+          </div>
+          <h3 class="midia-card-title">${escapeHtml(item.title)}</h3>
+          ${item.description ? `<p class="midia-card-desc">${escapeHtml(item.description)}</p>` : ''}
+        </div>
+        <div class="midia-card-foot">
+          <span class="midia-preview-hint">Clique para ver prévia</span>
+          <a class="midia-access-btn" href="${escapeHtml(item.url)}" rel="noopener noreferrer" target="_blank">
+            <span>ACESSAR PUBLICAÇÃO</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </article>
+  `).join('');
+}
+
+midiasPublicList.addEventListener('click', e => {
+  if(e.target.closest('.midia-access-btn')) return;
+  const card = e.target.closest('[data-midia-id]');
+  if(!card) return;
+  const found = midiasCache.find(m => m.id === card.dataset.midiaId);
+  if(found) openMidiaPreview(found);
+});
+midiasPublicList.addEventListener('keydown', e => {
+  if(e.key === 'Enter' || e.key === ' '){
+    const card = e.target.closest('[data-midia-id]');
+    if(!card) return;
+    e.preventDefault();
+    const found = midiasCache.find(m => m.id === card.dataset.midiaId);
+    if(found) openMidiaPreview(found);
+  }
+});
+
+/* Gerenciar Mídias no Painel Administrativo */
+const midiaForm = document.getElementById('midiaForm');
+const adminMidiasList = document.getElementById('adminMidiasList');
+const adminMidiasCount = document.getElementById('adminMidiasCount');
+const adminMidiaMsg = document.getElementById('adminMidiaMsg');
+const editMidiaId = document.getElementById('editMidiaId');
+const cancelMidiaEditBtn = document.getElementById('cancelMidiaEditBtn');
+const saveMidiaBtn = document.getElementById('saveMidiaBtn');
+const mdUrl = document.getElementById('mdUrl');
+const mdTitle = document.getElementById('mdTitle');
+const mdSource = document.getElementById('mdSource');
+const mdDate = document.getElementById('mdDate');
+const mdDesc = document.getElementById('mdDesc');
+const mdCoverUrl = document.getElementById('mdCoverUrl');
+const mdCoverFile = document.getElementById('mdCoverFile');
+const mdPublished = document.getElementById('mdPublished');
+const midiaCardLivePreview = document.getElementById('midiaCardLivePreview');
+
+function renderMidiaLivePreview(){
+  if(!midiaCardLivePreview) return;
+  const titleVal = mdTitle.value.trim() || 'Título da publicação aparecerá aqui';
+  const sourceVal = mdSource.value.trim() || 'Portal / Veículo';
+  const dateVal = mdDate.value.trim();
+  const descVal = mdDesc.value.trim() || 'Descrição resumida da reportagem ou publicação.';
+  const imgSrc = pendingMidiaCover || mdCoverUrl.value.trim() || 'Imagens e Logos/capa_galeria_fotos.png';
+
+  midiaCardLivePreview.innerHTML = `
+    <div class="midia-card" style="cursor:default;margin:0">
+      <div class="midia-thumb-wrap">
+        <img alt="" aria-hidden="true" class="midia-thumb-bg" src="${escapeHtml(imgSrc)}"/>
+        <img alt="${escapeHtml(titleVal)}" class="midia-thumb-fg" onerror="this.onerror=null;this.src='Imagens e Logos/capa_galeria_fotos.png'" src="${escapeHtml(imgSrc)}"/>
+      </div>
+      <div class="midia-card-body">
+        <div class="midia-meta-top">
+          <span>${escapeHtml(sourceVal)}</span>
+          ${dateVal ? `<span class="midia-date">• ${escapeHtml(dateVal)}</span>` : ''}
+        </div>
+        <div class="midia-card-title">${escapeHtml(titleVal)}</div>
+        <div class="midia-card-desc">${escapeHtml(descVal)}</div>
+      </div>
+    </div>
+  `;
+}
+
+[mdTitle, mdSource, mdDate, mdDesc, mdCoverUrl].forEach(el => {
+  if(el) el.addEventListener('input', renderMidiaLivePreview);
+});
+
+if(mdCoverFile){
+  mdCoverFile.addEventListener('change', () => {
+    const file = mdCoverFile.files && mdCoverFile.files[0];
+    if(!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      pendingMidiaCover = ev.target.result;
+      mdCoverUrl.value = '';
+      renderMidiaLivePreview();
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+document.getElementById('autoFetchMidiaBtn').addEventListener('click', async () => {
+  const rawLink = mdUrl.value.trim();
+  if(!rawLink){
+    adminMidiaMsg.textContent = 'Insira o link da publicação antes de buscar.';
+    return;
+  }
+  adminMidiaMsg.textContent = 'Buscando dados da publicação...';
+  try{
+    const res = await fetch('/api/midias/fetch?url=' + encodeURIComponent(rawLink));
+    if(res.ok){
+      const meta = await res.json();
+      if(meta.title && !mdTitle.value.trim()) mdTitle.value = meta.title;
+      if(meta.source && !mdSource.value.trim()) mdSource.value = meta.source;
+      if(meta.date && !mdDate.value.trim()) mdDate.value = meta.date;
+      if(meta.description && !mdDesc.value.trim()) mdDesc.value = meta.description;
+      if(meta.image && !pendingMidiaCover && !mdCoverUrl.value.trim()){
+        mdCoverUrl.value = meta.image;
+      }
+      renderMidiaLivePreview();
+      adminMidiaMsg.textContent = 'Dados carregados. Revise e ajuste manualmente se necessário.';
+      return;
+    }
+  }catch(e){}
+
+  // Fallback informativo quando o endpoint /api/midias/fetch não está publicado ainda
+  try{
+    const parsedUrl = new URL(rawLink);
+    if(!mdSource.value.trim()){
+      const host = parsedUrl.hostname.replace(/^www\./, '').split('.')[0];
+      if(host) mdSource.value = host.charAt(0).toUpperCase() + host.slice(1);
+    }
+  }catch(e){}
+  renderMidiaLivePreview();
+  adminMidiaMsg.textContent = 'Leitura automática externa requer /api/midias/fetch no servidor; preencha ou ajuste os campos manualmente abaixo.';
+});
+
+function resetMidiaForm(){
+  midiaForm.reset();
+  editMidiaId.value = '';
+  pendingMidiaCover = '';
+  mdPublished.checked = true;
+  cancelMidiaEditBtn.hidden = true;
+  saveMidiaBtn.textContent = 'Salvar Publicação';
+  adminMidiaMsg.textContent = '';
+  renderMidiaLivePreview();
+}
+cancelMidiaEditBtn.addEventListener('click', resetMidiaForm);
+
+async function syncMidiaMutation(method, payload){
+  const token = getAdminToken();
+  try{
+    const res = await fetch('/api/midias', {
+      method,
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': 'Bearer ' + token
+      },
+      body: JSON.stringify(payload)
+    });
+    if(res.ok){
+      const data = await res.json();
+      if(Array.isArray(data.midias)){
+        midiasCache = data.midias;
+        saveLocalMidias(midiasCache);
+        return true;
+      }
+    }
+  }catch(e){}
+  return false;
+}
+
+midiaForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  const id = editMidiaId.value;
+  const title = mdTitle.value.trim();
+  const source = mdSource.value.trim();
+  const date = mdDate.value.trim();
+  const description = mdDesc.value.trim();
+  const url = mdUrl.value.trim();
+  const cover = pendingMidiaCover || mdCoverUrl.value.trim() || 'Imagens e Logos/capa_galeria_fotos.png';
+  const published = mdPublished.checked;
+  const existing = midiasCache.find(m => m.id === id);
+
+  const entry = {
+    id: id || ('midia-' + Date.now()),
+    title,
+    source,
+    date,
+    description,
+    url,
+    cover,
+    published,
+    timestamp: parseDateToTs(date) || (existing && existing.timestamp) || Date.now()
+  };
+
+  adminMidiaMsg.textContent = 'Salvando publicação...';
+  const synced = await syncMidiaMutation(id ? 'PUT' : 'POST', entry);
+  if(!synced){
+    if(id){
+      midiasCache = midiasCache.map(m => m.id === id ? entry : m);
+    } else {
+      midiasCache.unshift(entry);
+    }
+    saveLocalMidias(midiasCache);
+  }
+
+  renderPublicMidias();
+  renderAdminMidias();
+  resetMidiaForm();
+  adminMidiaMsg.textContent = 'Publicação salva com sucesso!';
+});
+
+function renderAdminMidias(){
+  if(!adminMidiasList) return;
+  const sorted = getSortedMidias(false);
+  adminMidiasCount.textContent = sorted.length;
+
+  if(!sorted.length){
+    adminMidiasList.innerHTML = '<p class="modal-intro">Nenhuma publicação cadastrada.</p>';
+    return;
+  }
+
+  adminMidiasList.innerHTML = sorted.map(m => `
+    <div class="admin-item">
+      <img alt="${escapeHtml(m.title)}" class="admin-item-thumb" onerror="this.onerror=null;this.src='Imagens e Logos/capa_galeria_fotos.png'" src="${escapeHtml(m.cover || 'Imagens e Logos/capa_galeria_fotos.png')}"/>
+      <div class="admin-item-info">
+        <strong>${escapeHtml(m.title)}</strong>
+        <small>${escapeHtml(m.source)}${m.date ? ' • ' + escapeHtml(m.date) : ''}</small>
+        <div class="admin-item-badges">
+          <span class="admin-pill ${m.published ? 'pub' : 'draft'}">${m.published ? 'Publicada' : 'Oculta'}</span>
+        </div>
+      </div>
+      <div class="admin-item-ctrls">
+        <button class="admin-mini-btn" data-mact="edit" data-id="${escapeHtml(m.id)}" type="button">Editar</button>
+        <button class="admin-mini-btn" data-mact="toggle" data-id="${escapeHtml(m.id)}" type="button">${m.published ? 'Despublicar' : 'Publicar'}</button>
+        <button class="admin-mini-btn del" data-mact="delete" data-id="${escapeHtml(m.id)}" type="button">Excluir</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+adminMidiasList.addEventListener('click', async e => {
+  const btn = e.target.closest('[data-mact]');
+  if(!btn) return;
+  const act = btn.dataset.mact;
+  const id = btn.dataset.id;
+  const target = midiasCache.find(m => m.id === id);
+  if(!target) return;
+
+  if(act === 'edit'){
+    editMidiaId.value = target.id;
+    mdUrl.value = target.url || '';
+    mdTitle.value = target.title || '';
+    mdSource.value = target.source || '';
+    mdDate.value = target.date || '';
+    mdDesc.value = target.description || '';
+    pendingMidiaCover = target.cover && target.cover.startsWith('data:') ? target.cover : '';
+    mdCoverUrl.value = pendingMidiaCover ? '' : (target.cover || '');
+    mdPublished.checked = Boolean(target.published);
+    cancelMidiaEditBtn.hidden = false;
+    saveMidiaBtn.textContent = 'Salvar Alterações';
+    renderMidiaLivePreview();
+    document.querySelectorAll('[data-admin-tab]').forEach(b => b.classList.remove('active'));
+    document.querySelector('[data-admin-tab="midias-form"]').classList.add('active');
+    galleryForm.hidden = true;
+    adminGalleryList.hidden = true;
+    midiaForm.hidden = false;
+    adminMidiasList.hidden = true;
+  } else if(act === 'toggle'){
+    const updated = { ...target, published: !target.published };
+    const synced = await syncMidiaMutation('PUT', updated);
+    if(!synced){
+      midiasCache = midiasCache.map(m => m.id === id ? updated : m);
+      saveLocalMidias(midiasCache);
+    }
+    renderPublicMidias();
+    renderAdminMidias();
+  } else if(act === 'delete'){
+    if(!confirm(`Deseja realmente excluir a publicação "${target.title}"?`)) return;
+    const synced = await syncMidiaMutation('DELETE', { id });
+    if(!synced){
+      midiasCache = midiasCache.filter(m => m.id !== id);
+      saveLocalMidias(midiasCache);
+    }
+    renderPublicMidias();
+    renderAdminMidias();
+  }
+});
+
+// Atualizar abas do Painel Administrativo para incluir midias-form e midias-list
+document.querySelectorAll('[data-admin-tab]').forEach(tabBtn => {
+  tabBtn.addEventListener('click', () => {
+    const tab = tabBtn.dataset.adminTab;
+    galleryForm.hidden = tab !== 'form';
+    adminGalleryList.hidden = tab !== 'list';
+    midiaForm.hidden = tab !== 'midias-form';
+    adminMidiasList.hidden = tab !== 'midias-list';
+    if(tab === 'midias-form') renderMidiaLivePreview();
+  });
+});
+
+// Integrar Escape para midiaPreviewModal e midiasModal
+document.addEventListener('keydown', event => {
+  if(event.key === 'Escape'){
+    if(midiaPreviewModal.classList.contains('open')){
+      closeMidiaPreview();
+      return;
+    }
+    if(midiasModal.classList.contains('open')){
+      closeMidiasModal();
+    }
+  }
+});
+
+renderMidiaLivePreview();
+fetchMidias();
+
+/* ==========================================================================
+   SESSÃO PERSISTENTE DO ADMIN (MANTER LOGADO APÓS LOGAR UMA VEZ)
+   ========================================================================== */
+const PERSISTENT_AUTH_KEY = 'comando7_admin_session_persisted_v1';
+const origGetToken = getAdminToken;
+const origSetToken = setAdminToken;
+
+getAdminToken = function(){
+  try{
+    const s = sessionStorage.getItem(SESSION_KEY);
+    if(s) return s;
+    const p = localStorage.getItem(PERSISTENT_AUTH_KEY);
+    if(p){
+      sessionStorage.setItem(SESSION_KEY, p);
+      return p;
+    }
+  }catch(e){}
+  return origGetToken();
+};
+
+setAdminToken = function(t){
+  origSetToken(t);
+  try{
+    if(t) localStorage.setItem(PERSISTENT_AUTH_KEY, t);
+    else localStorage.removeItem(PERSISTENT_AUTH_KEY);
+  }catch(e){}
+};
+
+/* ==========================================================================
+   LIXEIRA (GALERIAS E MÍDIAS EXCLUÍDAS COM RESTAURAR E EXCLUIR DEFINITIVO)
+   ========================================================================== */
+const TRASH_STORAGE_KEY = 'comando7_trash_v1';
+let trashCache = [];
+
+function loadLocalTrash(){
+  try{
+    const raw = localStorage.getItem(TRASH_STORAGE_KEY);
+    if(raw){
+      const parsed = JSON.parse(raw);
+      if(Array.isArray(parsed)) return parsed;
+    }
+  }catch(e){}
+  return [];
+}
+function saveLocalTrash(list){
+  trashCache = list;
+  try{ localStorage.setItem(TRASH_STORAGE_KEY, JSON.stringify(list)); }catch(e){}
+}
+trashCache = loadLocalTrash();
+
+const adminTrashList = document.getElementById('adminTrashList');
+const adminTrashCount = document.getElementById('adminTrashCount');
+
+function renderAdminTrash(){
+  if(!adminTrashList) return;
+  if(adminTrashCount) adminTrashCount.textContent = trashCache.length;
+  if(!trashCache.length){
+    adminTrashList.innerHTML = '<p class="modal-intro">A lixeira está vazia. Itens apagados de Galerias ou Mídias aparecem aqui para restaurar ou excluir de vez.</p>';
+    return;
+  }
+  adminTrashList.innerHTML = `
+    <div class="admin-subbar">
+      <span style="font-size:11.5px;color:#ccc;font-weight:700">Itens na Lixeira (${trashCache.length})</span>
+      <button class="admin-mini-btn del" id="emptyTrashBtn" type="button">Esvaziar Lixeira</button>
+    </div>
+  ` + trashCache.map(t => {
+    const item = t.data || {};
+    const isGal = t.kind === 'gallery';
+    return `
+      <div class="admin-item">
+        <img alt="${escapeHtml(item.title || '')}" class="admin-item-thumb" onerror="this.onerror=null;this.src='Imagens e Logos/capa_galeria_fotos.png'" src="${escapeHtml(item.cover || 'Imagens e Logos/capa_galeria_fotos.png')}"/>
+        <div class="admin-item-info">
+          <strong>${escapeHtml(item.title || 'Item sem título')}</strong>
+          <small>${isGal ? (escapeHtml(item.city || '') + ' – ' + escapeHtml(item.state || '')) : escapeHtml(item.source || 'Mídia')}</small>
+          <div class="admin-item-badges">
+            <span class="admin-pill trash">${isGal ? 'Galeria na Lixeira' : 'Mídia na Lixeira'}</span>
+          </div>
+        </div>
+        <div class="admin-item-ctrls">
+          <button class="admin-mini-btn" data-trash-act="restore" data-tid="${escapeHtml(t.trashId)}" type="button">♻ Restaurar</button>
+          <button class="admin-mini-btn del" data-trash-act="purge" data-tid="${escapeHtml(t.trashId)}" type="button">❌ Excluir Definitivamente</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+if(adminTrashList){
+  adminTrashList.addEventListener('click', async e => {
+    const emptyBtn = e.target.closest('#emptyTrashBtn');
+    if(emptyBtn){
+      if(!confirm('Apagar todos os itens da lixeira permanentemente?')) return;
+      saveLocalTrash([]);
+      renderAdminTrash();
+      return;
+    }
+    const btn = e.target.closest('[data-trash-act]');
+    if(!btn) return;
+    const act = btn.dataset.trashAct;
+    const tid = btn.dataset.tid;
+    const entry = trashCache.find(x => x.trashId === tid);
+    if(!entry) return;
+
+    if(act === 'restore'){
+      if(entry.kind === 'gallery'){
+        const restored = { ...entry.data, published: true };
+        await syncGalleryMutation('POST', restored);
+        if(!galleriesCache.some(g => g.id === restored.id)){
+          galleriesCache.unshift(restored);
+          saveLocalGalleries(galleriesCache);
+        }
+        renderPublicGalleries();
+        renderAdminGalleries();
+      } else {
+        const restored = { ...entry.data, published: true };
+        await syncMidiaMutation('POST', restored);
+        if(!midiasCache.some(m => m.id === restored.id)){
+          midiasCache.unshift(restored);
+          saveLocalMidias(midiasCache);
+        }
+        renderPublicMidias();
+        renderAdminMidias();
+      }
+      saveLocalTrash(trashCache.filter(x => x.trashId !== tid));
+      renderAdminTrash();
+      showShareToast('Item restaurado com sucesso!');
+    } else if(act === 'purge'){
+      if(!confirm('Excluir este item definitivamente? Esta ação não pode ser desfeita.')) return;
+      saveLocalTrash(trashCache.filter(x => x.trashId !== tid));
+      renderAdminTrash();
+    }
+  });
+}
+
+// Intercept gallery delete to move to Trash first
+const galleryListClone = adminGalleryList.cloneNode(true);
+adminGalleryList.parentNode.replaceChild(galleryListClone, adminGalleryList);
+const cleanGalleryList = document.getElementById('adminGalleryList');
+
+cleanGalleryList.addEventListener('click', async e => {
+  const btn = e.target.closest('[data-act]');
+  if(!btn) return;
+  const act = btn.dataset.act;
+  const id = btn.dataset.id;
+  const target = galleriesCache.find(g => g.id === id);
+  if(!target) return;
+
+  if(act === 'edit'){
+    editGalleryId.value = target.id;
+    document.getElementById('evName').value = target.title;
+    document.getElementById('evCity').value = target.city;
+    document.getElementById('evState').value = target.state;
+    document.getElementById('evPhotographer').value = target.photographer;
+    document.getElementById('evUrl').value = target.url;
+    document.getElementById('evFeatured').checked = Boolean(target.featured);
+    pendingCoverDataUrl = target.cover;
+    evPreviewImg.src = target.cover;
+    evPreviewBox.classList.add('has-img');
+    cancelEditBtn.hidden = false;
+    saveGalleryBtn.textContent = 'Salvar Alterações';
+    document.querySelector('[data-admin-tab="form"]').click();
+  } else if(act === 'toggle-pub'){
+    const updated = { ...target, published: !target.published };
+    const synced = await syncGalleryMutation('PUT', updated);
+    if(!synced){
+      galleriesCache = galleriesCache.map(g => g.id === id ? updated : g);
+      saveLocalGalleries(galleriesCache);
+    }
+    renderPublicGalleries();
+    renderAdminGalleries();
+  } else if(act === 'toggle-feat'){
+    const updated = { ...target, featured: !target.featured };
+    const synced = await syncGalleryMutation('PUT', updated);
+    if(!synced){
+      galleriesCache = galleriesCache.map(g => g.id === id ? updated : g);
+      saveLocalGalleries(galleriesCache);
+    }
+    renderPublicGalleries();
+    renderAdminGalleries();
+  } else if(act === 'delete'){
+    if(!confirm(`Mover a galeria "${target.title}" para a Lixeira? Você poderá restaurar depois.`)) return;
+    saveLocalTrash([{ trashId: 'tr-gal-' + Date.now(), kind: 'gallery', data: target }, ...trashCache]);
+    await syncGalleryMutation('DELETE', { id });
+    galleriesCache = galleriesCache.filter(g => g.id !== id);
+    saveLocalGalleries(galleriesCache);
+    renderPublicGalleries();
+    renderAdminGalleries();
+    renderAdminTrash();
+    showShareToast('Galeria enviada para a Lixeira.');
+  }
+});
+
+// Intercept midia delete to move to Trash first
+const midiasListClone = adminMidiasList.cloneNode(true);
+adminMidiasList.parentNode.replaceChild(midiasListClone, adminMidiasList);
+const cleanMidiasList = document.getElementById('adminMidiasList');
+
+cleanMidiasList.addEventListener('click', async e => {
+  const btn = e.target.closest('[data-mact]');
+  if(!btn) return;
+  const act = btn.dataset.mact;
+  const id = btn.dataset.id;
+  const target = midiasCache.find(m => m.id === id);
+  if(!target) return;
+
+  if(act === 'edit'){
+    editMidiaId.value = target.id;
+    mdUrl.value = target.url || '';
+    mdTitle.value = target.title || '';
+    mdSource.value = target.source || '';
+    mdDate.value = target.date || '';
+    mdDesc.value = target.description || '';
+    pendingMidiaCover = target.cover && target.cover.startsWith('data:') ? target.cover : '';
+    mdCoverUrl.value = pendingMidiaCover ? '' : (target.cover || '');
+    mdPublished.checked = Boolean(target.published);
+    cancelMidiaEditBtn.hidden = false;
+    saveMidiaBtn.textContent = 'Salvar Alterações';
+    renderMidiaLivePreview();
+    document.querySelectorAll('[data-admin-tab]').forEach(b => b.classList.remove('active'));
+    document.querySelector('[data-admin-tab="midias-form"]').classList.add('active');
+    galleryForm.hidden = true;
+    cleanGalleryList.hidden = true;
+    midiaForm.hidden = false;
+    cleanMidiasList.hidden = true;
+    if(adminTrashList) adminTrashList.hidden = true;
+  } else if(act === 'toggle'){
+    const updated = { ...target, published: !target.published };
+    const synced = await syncMidiaMutation('PUT', updated);
+    if(!synced){
+      midiasCache = midiasCache.map(m => m.id === id ? updated : m);
+      saveLocalMidias(midiasCache);
+    }
+    renderPublicMidias();
+    renderAdminMidias();
+  } else if(act === 'delete'){
+    if(!confirm(`Mover a publicação "${target.title}" para a Lixeira?`)) return;
+    saveLocalTrash([{ trashId: 'tr-mid-' + Date.now(), kind: 'midia', data: target }, ...trashCache]);
+    await syncMidiaMutation('DELETE', { id });
+    midiasCache = midiasCache.filter(m => m.id !== id);
+    saveLocalMidias(midiasCache);
+    renderPublicMidias();
+    renderAdminMidias();
+    renderAdminTrash();
+    showShareToast('Publicação enviada para a Lixeira.');
+  }
+});
+
+/* ==========================================================================
+   EDITAR BIOGRAFIA, CIDADE, CARTÕES, FOTOS, MÚSICAS, REDES, E-MAIL & MANIFESTO
+   ========================================================================== */
+const BIO_STORAGE_KEY = 'comando7_bio_custom_v2';
+const MUSIC_STORAGE_KEY = 'comando7_musics_custom_v2';
+const BRAND_STORAGE_KEY = 'comando7_brand_custom_v2';
+const LINKS_STORAGE_KEY = 'comando7_links_custom_v2';
+
+const bioSection = document.getElementById('biografia');
+const bioParagraphs = bioSection ? Array.from(bioSection.querySelectorAll(':scope > p')) : [];
+const defaultBioTexts = bioParagraphs.map(p => p.innerHTML);
+
+const mangaModalBody = document.getElementById('mangaModalBody');
+const cityParagraphs = mangaModalBody ? Array.from(mangaModalBody.querySelectorAll('p')) : [];
+const defaultCityTitle = document.getElementById('mangaTitle')?.innerHTML || 'Manga <em>| Minas Gerais</em>';
+const defaultCityTexts = cityParagraphs.map(p => p.innerHTML);
+
+function readFileAsDataUrl(fileInput, cb){
+  const f = fileInput && fileInput.files && fileInput.files[0];
+  if(!f) return;
+  const r = new FileReader();
+  r.onload = ev => cb(ev.target.result);
+  r.readAsDataURL(f);
+}
+
+let pendingHeroPhoto = '';
+let pendingBioSingerPhoto = '';
+let pendingFooterLogo = '';
+let pendingBioEmblem = '';
+let pendingMusicCover = '';
+
+function updateDynamicManifest(){
+  try{
+    const cfg = getBrandConfig();
+    const bioSaved = JSON.parse(localStorage.getItem(BIO_STORAGE_KEY) || '{}');
+    const iconUrl = new URL(bioSaved.heroPhoto || cfg.featuredShortcutImg || 'Imagens e Logos/igor_perfil_e_favicon.jpg', window.location.href).href;
+    const startUrl = window.location.href.split('#')[0];
+    const manifestObj = {
+      name: 'COMANDO 7 | Página Oficial',
+      short_name: 'COMANDO 7',
+      description: 'Pagodão • Arrochadeira • O Comandante do Grave na Voz',
+      start_url: startUrl,
+      scope: './',
+      display: 'standalone',
+      background_color: '#080808',
+      theme_color: '#ff7a1a',
+      icons: [
+        { src: iconUrl, sizes: '192x192', type: 'image/jpeg', purpose: 'any maskable' },
+        { src: iconUrl, sizes: '512x512', type: 'image/jpeg', purpose: 'any maskable' }
+      ]
+    };
+    const linkEl = document.getElementById('dynamicWebManifest');
+    if(linkEl){
+      const blob = new Blob([JSON.stringify(manifestObj)], { type: 'application/manifest+json' });
+      linkEl.href = URL.createObjectURL(blob);
+    }
+    const ogImg = document.querySelector('meta[property="og:image"]');
+    const twImg = document.querySelector('meta[name="twitter:image"]');
+    const favEl = document.querySelector('link[rel="icon"]');
+    const appleEl = document.querySelector('link[rel="apple-touch-icon"]');
+    if(ogImg) ogImg.setAttribute('content', iconUrl);
+    if(twImg) twImg.setAttribute('content', iconUrl);
+    if(favEl) favEl.setAttribute('href', iconUrl);
+    if(appleEl) appleEl.setAttribute('href', iconUrl);
+  }catch(e){}
+}
+
+function applySavedBio(){
+  try{
+    const raw = localStorage.getItem(BIO_STORAGE_KEY);
+    if(raw){
+      const d = JSON.parse(raw);
+      if(Array.isArray(d.paragraphs)){
+        d.paragraphs.forEach((htmlStr, idx) => {
+          if(bioParagraphs[idx] && typeof htmlStr === 'string'){
+            bioParagraphs[idx].innerHTML = htmlStr;
+          }
+        });
+      }
+      if(d.stats){
+        if(d.stats.members) document.getElementById('statMembersVal').textContent = d.stats.members;
+        if(d.stats.singer) document.getElementById('statSingerVal').textContent = d.stats.singer;
+        if(d.stats.singerIg) document.getElementById('statSingerIgLink').href = d.stats.singerIg;
+        if(d.stats.genre1) document.getElementById('statGenre1Val').textContent = d.stats.genre1;
+        if(d.stats.genre2) document.getElementById('statGenre2Val').textContent = d.stats.genre2;
+        if(d.stats.city) document.getElementById('statCityVal').textContent = d.stats.city;
+        if(d.stats.prod) document.getElementById('statProdVal').textContent = d.stats.prod;
+        if(d.stats.prodIg) document.getElementById('statProdIgLink').href = d.stats.prodIg;
+      }
+      if(d.cityTitle && document.getElementById('mangaTitle')){
+        document.getElementById('mangaTitle').innerHTML = d.cityTitle;
+      }
+      if(Array.isArray(d.cityParagraphs)){
+        d.cityParagraphs.forEach((htmlStr, idx) => {
+          if(cityParagraphs[idx] && typeof htmlStr === 'string'){
+            cityParagraphs[idx].innerHTML = htmlStr;
+          }
+        });
+      }
+      if(d.heroPhoto){
+        const hImg = document.querySelector('.brand-logo img');
+        if(hImg) hImg.src = d.heroPhoto;
+      }
+      if(d.bioSingerPhoto){
+        const sImg = document.querySelector('.bio-singer-frame img');
+        if(sImg) sImg.src = d.bioSingerPhoto;
+      }
+    }
+  }catch(e){}
+  updateDynamicManifest();
+}
+
+function populateBioForm(){
+  document.getElementById('bioP1').value = bioParagraphs[0] ? bioParagraphs[0].innerHTML : '';
+  document.getElementById('bioP2').value = bioParagraphs[1] ? bioParagraphs[1].innerHTML : '';
+  document.getElementById('bioP3').value = bioParagraphs[2] ? bioParagraphs[2].innerHTML : '';
+  document.getElementById('bioP4').value = bioParagraphs[3] ? bioParagraphs[3].innerHTML : '';
+
+  document.getElementById('editStatMembers').value = document.getElementById('statMembersVal')?.textContent || '“14”';
+  document.getElementById('editStatSinger').value = document.getElementById('statSingerVal')?.textContent || 'Igor Almeida';
+  document.getElementById('editStatSingerIg').value = document.getElementById('statSingerIgLink')?.getAttribute('href') || '';
+  document.getElementById('editStatGenre1').value = document.getElementById('statGenre1Val')?.textContent || 'Pagodão';
+  document.getElementById('editStatGenre2').value = document.getElementById('statGenre2Val')?.textContent || 'Arrochadeira';
+  document.getElementById('editStatCity').value = document.getElementById('statCityVal')?.textContent || 'Manga (MG)';
+  document.getElementById('editStatProd').value = document.getElementById('statProdVal')?.textContent || 'WJ Produções';
+  document.getElementById('editStatProdIg').value = document.getElementById('statProdIgLink')?.getAttribute('href') || '';
+
+  document.getElementById('cityTitleInput').value = document.getElementById('mangaTitle')?.innerHTML || '';
+  document.getElementById('cityP1').value = cityParagraphs[0] ? cityParagraphs[0].innerHTML : '';
+  document.getElementById('cityP2').value = cityParagraphs[1] ? cityParagraphs[1].innerHTML : '';
+  document.getElementById('cityP3').value = cityParagraphs[2] ? cityParagraphs[2].innerHTML : '';
+}
+
+document.getElementById('heroPhotoFile')?.addEventListener('change', e => readFileAsDataUrl(e.target, res => { pendingHeroPhoto = res; }));
+document.getElementById('bioSingerPhotoFile')?.addEventListener('change', e => readFileAsDataUrl(e.target, res => { pendingBioSingerPhoto = res; }));
+
+document.getElementById('adminBioForm')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const paragraphs = [
+    document.getElementById('bioP1').value,
+    document.getElementById('bioP2').value,
+    document.getElementById('bioP3').value,
+    document.getElementById('bioP4').value
+  ];
+  const stats = {
+    members: document.getElementById('editStatMembers').value.trim(),
+    singer: document.getElementById('editStatSinger').value.trim(),
+    singerIg: document.getElementById('editStatSingerIg').value.trim(),
+    genre1: document.getElementById('editStatGenre1').value.trim(),
+    genre2: document.getElementById('editStatGenre2').value.trim(),
+    city: document.getElementById('editStatCity').value.trim(),
+    prod: document.getElementById('editStatProd').value.trim(),
+    prodIg: document.getElementById('editStatProdIg').value.trim()
+  };
+  const cityTitle = document.getElementById('cityTitleInput').value.trim();
+  const cParagraphs = [
+    document.getElementById('cityP1').value,
+    document.getElementById('cityP2').value,
+    document.getElementById('cityP3').value
+  ];
+  const prev = (() => { try{ return JSON.parse(localStorage.getItem(BIO_STORAGE_KEY) || '{}'); }catch(err){ return {}; } })();
+  const payload = {
+    paragraphs,
+    stats,
+    cityTitle,
+    cityParagraphs: cParagraphs,
+    heroPhoto: pendingHeroPhoto || prev.heroPhoto || '',
+    bioSingerPhoto: pendingBioSingerPhoto || prev.bioSingerPhoto || ''
+  };
+  localStorage.setItem(BIO_STORAGE_KEY, JSON.stringify(payload));
+  applySavedBio();
+  document.getElementById('adminBioMsg').textContent = 'Biografia da banda, história da cidade, dados e fotos atualizados!';
+  showShareToast('Biografia e cidade salvas!');
+});
+
+document.getElementById('resetBioBtn')?.addEventListener('click', () => {
+  localStorage.removeItem(BIO_STORAGE_KEY);
+  bioParagraphs.forEach((p, i) => { p.innerHTML = defaultBioTexts[i]; });
+  if(document.getElementById('mangaTitle')) document.getElementById('mangaTitle').innerHTML = defaultCityTitle;
+  cityParagraphs.forEach((p, i) => { p.innerHTML = defaultCityTexts[i]; });
+  const hImg = document.querySelector('.brand-logo img');
+  if(hImg) hImg.src = 'Imagens e Logos/igor_perfil_e_favicon.jpg';
+  const sImg = document.querySelector('.bio-singer-frame img');
+  if(sImg) sImg.src = 'Imagens e Logos/foto_igor_biografia.jpg';
+  populateBioForm();
+  updateDynamicManifest();
+  document.getElementById('adminBioMsg').textContent = 'Biografia da banda e da cidade restauradas ao padrão.';
+});
+
+/* Músicas: ler existentes, adicionar novas, editar e apagar (preservando sempre a capa real da música) */
+const musicListContainer = document.querySelector('#musicas .music-list');
+function getDefaultMusicsFromDom(){
+  if(!musicListContainer) return [];
+  return Array.from(musicListContainer.querySelectorAll('.music-item')).map((a, idx) => ({
+    id: 'ms-' + idx,
+    title: (a.querySelector('span:not(.play)')?.textContent || '').trim(),
+    url: a.getAttribute('href') || '#',
+    platform: (a.querySelector('.track-platform')?.textContent || 'Sua Música').trim(),
+    cover: a.querySelector('img')?.getAttribute('src') || 'Imagens e Logos/logo_biografia.png'
+  }));
+}
+
+let musicsCache = (() => {
+  try{
+    const saved = localStorage.getItem(MUSIC_STORAGE_KEY);
+    if(saved){
+      const parsed = JSON.parse(saved);
+      if(Array.isArray(parsed) && parsed.length) return parsed;
+    }
+  }catch(e){}
+  return getDefaultMusicsFromDom();
+})();
+
+function renderPublicMusics(){
+  if(!musicListContainer) return;
+  musicListContainer.innerHTML = musicsCache.map(m => `
+    <a class="music-item" href="${escapeHtml(m.url)}" rel="noopener noreferrer" target="_blank">
+      <img alt="Capa oficial de ${escapeHtml(m.title)}" class="track-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="${escapeHtml(m.cover || 'Imagens e Logos/logo_biografia.png')}"/>
+      <span>${escapeHtml(m.title)}</span>
+      <small class="track-platform">${escapeHtml(m.platform || 'Sua Música')}</small>
+      <span class="play">↗</span>
+    </a>
+  `).join('');
+}
+
+function renderAdminMusics(){
+  const listEl = document.getElementById('adminMusicList');
+  if(!listEl) return;
+  listEl.innerHTML = musicsCache.map((m, idx) => `
+    <div class="admin-item">
+      <img alt="${escapeHtml(m.title)}" class="admin-item-thumb" onerror="this.onerror=null;this.src='Imagens e Logos/logo_biografia.png'" src="${escapeHtml(m.cover || 'Imagens e Logos/logo_biografia.png')}"/>
+      <div class="admin-item-info">
+        <strong>${escapeHtml(m.title)}</strong>
+        <small>${escapeHtml(m.platform || 'Sua Música')} • ${escapeHtml(m.url)}</small>
+      </div>
+      <div class="admin-item-ctrls">
+        <button class="admin-mini-btn" data-ms-act="edit" data-idx="${idx}" type="button">Editar</button>
+        <button class="admin-mini-btn del" data-ms-act="del" data-idx="${idx}" type="button">Remover</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+document.getElementById('msCoverFile')?.addEventListener('change', e => readFileAsDataUrl(e.target, res => { pendingMusicCover = res; }));
+
+document.getElementById('adminMusicForm')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const editIdxRaw = document.getElementById('editMusicIndex').value;
+  const title = document.getElementById('msTitle').value.trim();
+  const url = document.getElementById('msUrl').value.trim();
+  const platform = document.getElementById('msPlatform').value.trim() || 'Sua Música';
+  const existingItem = editIdxRaw !== '' ? musicsCache[Number(editIdxRaw)] : null;
+  const cover = pendingMusicCover || document.getElementById('msCoverUrl').value.trim() || (existingItem && existingItem.cover) || 'Imagens e Logos/logo_biografia.png';
+  const entry = { id: 'ms-' + Date.now(), title, url, platform, cover };
+
+  if(editIdxRaw !== ''){
+    const idx = Number(editIdxRaw);
+    if(musicsCache[idx]) musicsCache[idx] = entry;
+  } else {
+    musicsCache.unshift(entry);
+  }
+  localStorage.setItem(MUSIC_STORAGE_KEY, JSON.stringify(musicsCache));
+  renderPublicMusics();
+  renderAdminMusics();
+  document.getElementById('adminMusicForm').reset();
+  document.getElementById('editMusicIndex').value = '';
+  document.getElementById('cancelMusicEditBtn').hidden = true;
+  pendingMusicCover = '';
+  document.getElementById('adminMusicMsg').textContent = 'Repertório e capa da música salvos com sucesso!';
+});
+
+document.getElementById('cancelMusicEditBtn')?.addEventListener('click', () => {
+  document.getElementById('adminMusicForm').reset();
+  document.getElementById('editMusicIndex').value = '';
+  document.getElementById('cancelMusicEditBtn').hidden = true;
+  pendingMusicCover = '';
+});
+
+document.getElementById('adminMusicList')?.addEventListener('click', e => {
+  const btn = e.target.closest('[data-ms-act]');
+  if(!btn) return;
+  const idx = Number(btn.dataset.idx);
+  const item = musicsCache[idx];
+  if(!item) return;
+  if(btn.dataset.msAct === 'edit'){
+    document.getElementById('editMusicIndex').value = String(idx);
+    document.getElementById('msTitle').value = item.title;
+    document.getElementById('msUrl').value = item.url;
+    document.getElementById('msPlatform').value = item.platform;
+    pendingMusicCover = item.cover && item.cover.startsWith('data:') ? item.cover : '';
+    document.getElementById('msCoverUrl').value = pendingMusicCover ? '' : (item.cover || '');
+    document.getElementById('cancelMusicEditBtn').hidden = false;
+  } else if(btn.dataset.msAct === 'del'){
+    if(!confirm(`Remover "${item.title}" do repertório?`)) return;
+    musicsCache.splice(idx, 1);
+    localStorage.setItem(MUSIC_STORAGE_KEY, JSON.stringify(musicsCache));
+    renderPublicMusics();
+    renderAdminMusics();
+  }
+});
+
+/* Redes Sociais, Plataformas Digitais & E-mail de Contato */
+const publicSocialRow = document.getElementById('publicSocialRow');
+const publicPlatformsRow = document.getElementById('publicPlatformsRow');
+
+function getDefaultPlatformsFromDom(){
+  if(!publicPlatformsRow) return [];
+  return Array.from(publicPlatformsRow.querySelectorAll('a')).map(a => ({
+    name: a.getAttribute('title') || a.getAttribute('aria-label') || 'Plataforma',
+    url: a.getAttribute('href') || '#',
+    svg: a.innerHTML
+  }));
+}
+
+let platformsCache = (() => {
+  try{
+    const saved = JSON.parse(localStorage.getItem(LINKS_STORAGE_KEY) || '{}');
+    if(Array.isArray(saved.platforms) && saved.platforms.length) return saved.platforms;
+  }catch(e){}
+  return getDefaultPlatformsFromDom();
+})();
+
+function getGenericPlatformSvg(name){
+  const letter = escapeHtml((name || 'M').trim().charAt(0).toUpperCase());
+  return `<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ff7a1a"/><text x="12" y="16" text-anchor="middle" fill="#111" font-family="Inter,sans-serif" font-size="11" font-weight="900">${letter}</text></svg>`;
+}
+
+function renderPublicPlatforms(){
+  if(!publicPlatformsRow) return;
+  publicPlatformsRow.style.gridTemplateColumns = `repeat(${Math.min(platformsCache.length, 5)}, minmax(0, 1fr))`;
+  publicPlatformsRow.innerHTML = platformsCache.map(p => `
+    <a aria-label="${escapeHtml(p.name)}" class="social-tile" href="${escapeHtml(p.url)}" rel="noopener noreferrer" target="_blank" title="${escapeHtml(p.name)}">${p.svg || getGenericPlatformSvg(p.name)}</a>
+  `).join('');
+}
+
+function renderAdminPlatformsEditor(){
+  const wrap = document.getElementById('adminPlatformsFields');
+  if(!wrap) return;
+  wrap.innerHTML = platformsCache.map((p, idx) => `
+    <div style="display:grid;grid-template-columns:1fr auto;gap:6px;align-items:end;background:#181818;padding:8px;border-radius:10px;border:1px solid rgba(255,255,255,.08)">
+      <div class="admin-field">
+        <label>${escapeHtml(p.name)}</label>
+        <input data-plat-url-idx="${idx}" type="url" value="${escapeHtml(p.url)}"/>
+      </div>
+      <button class="admin-mini-btn del" data-del-plat="${idx}" type="button">Remover</button>
+    </div>
+  `).join('');
+}
+
+document.getElementById('adminPlatformsFields')?.addEventListener('click', e => {
+  const btn = e.target.closest('[data-del-plat]');
+  if(!btn) return;
+  const idx = Number(btn.dataset.delPlat);
+  if(platformsCache.length <= 1) return;
+  platformsCache.splice(idx, 1);
+  renderAdminPlatformsEditor();
+});
+
+document.getElementById('addPlatformBtn')?.addEventListener('click', () => {
+  const name = document.getElementById('newPlatName').value.trim();
+  const url = document.getElementById('newPlatUrl').value.trim();
+  if(!name || !url) return;
+  platformsCache.push({ name, url, svg: getGenericPlatformSvg(name) });
+  document.getElementById('newPlatName').value = '';
+  document.getElementById('newPlatUrl').value = '';
+  renderAdminPlatformsEditor();
+});
+
+function applySavedLinksAndEmail(){
+  try{
+    const saved = JSON.parse(localStorage.getItem(LINKS_STORAGE_KEY) || '{}');
+    if(saved.socials && publicSocialRow){
+      const links = publicSocialRow.querySelectorAll('a');
+      if(saved.socials.ig && links[0]) links[0].href = saved.socials.ig;
+      if(saved.socials.fb && links[1]) links[1].href = saved.socials.fb;
+      if(saved.socials.tt && links[2]) links[2].href = saved.socials.tt;
+    }
+    const emailCard = document.getElementById('publicEmailCard');
+    const emailSub = document.getElementById('publicEmailSub');
+    const emailArrow = document.getElementById('publicEmailArrow');
+    if(emailCard && emailSub){
+      const em = (saved.email || '').trim();
+      if(em){
+        emailCard.classList.remove('email-placeholder');
+        emailCard.href = 'mailto:' + em;
+        emailSub.textContent = em;
+        if(emailArrow) emailArrow.textContent = '↗';
+      } else {
+        emailCard.classList.add('email-placeholder');
+        emailCard.href = '#email';
+        emailSub.textContent = 'Endereço de E-mail Será Inserido Posteriormente';
+        if(emailArrow) emailArrow.textContent = '＋';
+      }
+    }
+  }catch(e){}
+  renderPublicPlatforms();
+}
+
+document.getElementById('publicEmailCard')?.addEventListener('click', e => {
+  if(e.currentTarget.classList.contains('email-placeholder')){
+    e.preventDefault();
+  }
+});
+
+function populateLinksForm(){
+  const saved = (() => { try{ return JSON.parse(localStorage.getItem(LINKS_STORAGE_KEY) || '{}'); }catch(e){ return {}; } })();
+  const socLinks = publicSocialRow ? publicSocialRow.querySelectorAll('a') : [];
+  document.getElementById('contactEmailInput').value = saved.email || '';
+  document.getElementById('socIgUrl').value = (saved.socials && saved.socials.ig) || (socLinks[0]?.href || '');
+  document.getElementById('socFbUrl').value = (saved.socials && saved.socials.fb) || (socLinks[1]?.href || '');
+  document.getElementById('socTtUrl').value = (saved.socials && saved.socials.tt) || (socLinks[2]?.href || '');
+  renderAdminPlatformsEditor();
+}
+
+document.getElementById('adminLinksForm')?.addEventListener('submit', e => {
+  e.preventDefault();
+  document.querySelectorAll('[data-plat-url-idx]').forEach(inp => {
+    const idx = Number(inp.dataset.platUrlIdx);
+    if(platformsCache[idx] && inp.value.trim()){
+      platformsCache[idx].url = inp.value.trim();
+    }
+  });
+  const payload = {
+    email: document.getElementById('contactEmailInput').value.trim(),
+    socials: {
+      ig: document.getElementById('socIgUrl').value.trim(),
+      fb: document.getElementById('socFbUrl').value.trim(),
+      tt: document.getElementById('socTtUrl').value.trim()
+    },
+    platforms: platformsCache
+  };
+  localStorage.setItem(LINKS_STORAGE_KEY, JSON.stringify(payload));
+  applySavedLinksAndEmail();
+  document.getElementById('adminLinksMsg').textContent = 'Redes sociais, plataformas digitais e e-mail salvos!';
+  showShareToast('Links e e-mail atualizados!');
+});
+
+/* Identidade: Logo do Rodapé, Ícone da Biografia, Imagem de Destaque e Direitos */
+function getBrandConfig(){
+  try{
+    return JSON.parse(localStorage.getItem(BRAND_STORAGE_KEY) || '{}');
+  }catch(e){ return {}; }
+}
+function applySavedBrand(){
+  const cfg = getBrandConfig();
+  if(cfg.footerLogo){
+    const fImg = document.querySelector('.footer-logo-link img');
+    if(fImg) fImg.src = cfg.footerLogo;
+  }
+  if(cfg.bioEmblem){
+    const bImg = document.querySelector('.bio-emblem img');
+    if(bImg) bImg.src = cfg.bioEmblem;
+  }
+  if(cfg.copyrightText){
+    const cLine = document.getElementById('copyrightLine');
+    if(cLine) cLine.innerHTML = escapeHtml(cfg.copyrightText);
+  }
+  updateDynamicManifest();
+}
+
+document.getElementById('footerLogoFile')?.addEventListener('change', e => readFileAsDataUrl(e.target, res => { pendingFooterLogo = res; }));
+document.getElementById('bioEmblemFile')?.addEventListener('change', e => readFileAsDataUrl(e.target, res => { pendingBioEmblem = res; }));
+
+document.getElementById('adminBrandForm')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const prev = getBrandConfig();
+  const next = {
+    footerLogo: pendingFooterLogo || document.getElementById('footerLogoUrl').value.trim() || prev.footerLogo || '',
+    bioEmblem: pendingBioEmblem || prev.bioEmblem || '',
+    featuredShortcutImg: document.getElementById('featuredShortcutImg').value.trim() || prev.featuredShortcutImg || 'Imagens e Logos/igor_perfil_e_favicon.jpg',
+    copyrightText: document.getElementById('copyrightTextInput').value.trim() || prev.copyrightText || ''
+  };
+  localStorage.setItem(BRAND_STORAGE_KEY, JSON.stringify(next));
+  applySavedBrand();
+  document.getElementById('adminBrandMsg').textContent = 'Identidade e rodapé salvos com sucesso!';
+  showShareToast('Identidade atualizada!');
+});
+
+// Unified Admin Tab Controller across all tabs
+document.querySelectorAll('[data-admin-tab]').forEach(tabBtn => {
+  tabBtn.addEventListener('click', () => {
+    document.querySelectorAll('[data-admin-tab]').forEach(b => b.classList.remove('active'));
+    tabBtn.classList.add('active');
+    const tab = tabBtn.dataset.adminTab;
+    galleryForm.hidden = tab !== 'form';
+    cleanGalleryList.hidden = tab !== 'list';
+    midiaForm.hidden = tab !== 'midias-form';
+    cleanMidiasList.hidden = tab !== 'midias-list';
+    if(adminTrashList) adminTrashList.hidden = tab !== 'trash';
+    const bioFormEl = document.getElementById('adminBioForm');
+    const musicTabEl = document.getElementById('adminMusicTab');
+    const linksFormEl = document.getElementById('adminLinksForm');
+    const brandFormEl = document.getElementById('adminBrandForm');
+    if(bioFormEl) bioFormEl.hidden = tab !== 'bio-edit';
+    if(musicTabEl) musicTabEl.hidden = tab !== 'music-edit';
+    if(linksFormEl) linksFormEl.hidden = tab !== 'links-edit';
+    if(brandFormEl) brandFormEl.hidden = tab !== 'brand-edit';
+
+    if(tab === 'midias-form') renderMidiaLivePreview();
+    if(tab === 'trash') renderAdminTrash();
+    if(tab === 'bio-edit') populateBioForm();
+    if(tab === 'music-edit') renderAdminMusics();
+    if(tab === 'links-edit') populateLinksForm();
+    if(tab === 'brand-edit'){
+      const cfg = getBrandConfig();
+      const cLine = document.getElementById('copyrightLine');
+      if(document.getElementById('copyrightTextInput')){
+        document.getElementById('copyrightTextInput').value = cfg.copyrightText || (cLine ? cLine.textContent.trim() : '');
+      }
+      if(document.getElementById('featuredShortcutImg')){
+        document.getElementById('featuredShortcutImg').value = cfg.featuredShortcutImg || 'Imagens e Logos/igor_perfil_e_favicon.jpg';
+      }
+    }
+  });
+});
+
+/* ==========================================================================
+   PRÉVIA INTELIGENTE DE MENSAGEM WHATSAPP (DATA, HORA, SAUDAÇÃO E DESTAQUES)
+   ========================================================================== */
+const waPreviewBox = document.getElementById('waPreviewBox');
+const waPreviewMeta = document.getElementById('waPreviewMeta');
+const waPreviewText = document.getElementById('waPreviewText');
+const waConfirmSendBtn = document.getElementById('waConfirmSendBtn');
+const waCopyMsgBtn = document.getElementById('waCopyMsgBtn');
+const closeWaPreviewBtn = document.getElementById('closeWaPreviewBtn');
+let currentWaTarget = null;
+let currentWaFormatted = '';
+
+function getGreetingByHour(hour){
+  if(hour >= 5 && hour < 12) return 'Bom dia';
+  if(hour >= 12 && hour < 18) return 'Boa tarde';
+  return 'Boa noite';
+}
+
+function buildWhatsappMessage(contactName){
+  const now = new Date();
+  const saudacao = getGreetingByHour(now.getHours());
+  const dataStr = now.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' });
+  const horaStr = now.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+
+  const msg =
+    `${saudacao}! Olá, *${contactName}*!
+` +
+    `📅 *Data:* ${dataStr}  |  🕒 *Horário:* ${horaStr}
+
+` +
+    `Gostaria de mais informações sobre a banda *COMANDO 7* (Igor Almeida): *agenda disponível*, *materiais* de divulgação/técnicos, *valores* para shows e condições de contratação.`;
+
+  return { msg, dataStr, horaStr, saudacao };
+}
+
+document.querySelectorAll('[data-wa-contact]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const contactName = btn.dataset.waName || 'Equipe';
+    const phone = btn.dataset.waPhone || '';
+    const built = buildWhatsappMessage(contactName);
+    currentWaTarget = { contactName, phone };
+    currentWaFormatted = built.msg;
+
+    if(waPreviewMeta){
+      waPreviewMeta.textContent = `Para: ${contactName} • Enviado em ${built.dataStr} às ${built.horaStr} (${built.saudacao})`;
+    }
+    if(waPreviewText){
+      waPreviewText.textContent = built.msg;
+    }
+    if(waPreviewBox){
+      waPreviewBox.hidden = false;
+      waPreviewBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  });
+});
+
+closeWaPreviewBtn?.addEventListener('click', () => {
+  if(waPreviewBox) waPreviewBox.hidden = true;
+});
+
+waCopyMsgBtn?.addEventListener('click', async () => {
+  if(!currentWaFormatted) return;
+  try{
+    await navigator.clipboard.writeText(currentWaFormatted);
+  }catch(e){
+    const t = document.createElement('textarea');
+    t.value = currentWaFormatted;
+    document.body.appendChild(t);
+    t.select();
+    document.execCommand('copy');
+    document.body.removeChild(t);
+  }
+  showShareToast('Mensagem do WhatsApp copiada!');
+});
+
+waConfirmSendBtn?.addEventListener('click', () => {
+  if(!currentWaTarget || !currentWaFormatted) return;
+  const url = `https://wa.me/${currentWaTarget.phone}?text=${encodeURIComponent(currentWaFormatted)}`;
+  window.open(url, '_blank', 'noopener,noreferrer');
+});
+
+applySavedBio();
+renderPublicMusics();
+renderAdminMusics();
+applySavedLinksAndEmail();
+applySavedBrand();
+renderAdminTrash();
+</script>
+</body>
+</html>
